@@ -1,0 +1,19 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;font-weight:600;src:url(space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(inter-latin-500-normal.woff2)}
+html,body{margin:0;background:transparent}
+#v{position:relative;width:1080px;height:1920px}
+.lab{position:absolute;left:70px;bottom:400px;max-width:880px;background:rgba(7,26,33,.82);border-radius:28px;padding:26px 36px 30px;color:#F3EEE4;box-shadow:0 12px 40px rgba(0,0,0,.25)}
+.lab .t{font-family:In;font-weight:500;font-size:28px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466}
+.lab .p{font-family:SG;font-weight:600;font-size:58px;line-height:1.08;margin-top:8px;letter-spacing:-.01em}
+.brand{position:absolute;right:70px;top:250px;display:flex;align-items:center;gap:12px;font-family:SG;font-weight:600;font-size:34px;color:#F3EEE4;text-shadow:0 2px 12px rgba(0,0,0,.5)}
+.brand img{width:64px}
+.hook{position:absolute;left:0;right:0;top:0;height:1100px;background:linear-gradient(rgba(7,26,33,.85),rgba(7,26,33,0))}
+.hook h1{position:absolute;left:80px;right:80px;top:330px;margin:0;font-family:SG;font-weight:600;font-size:104px;line-height:1.04;color:#F3EEE4;letter-spacing:-.02em}
+.hook h1 em{font-style:normal;color:#FF9466}
+</style></head><body><div id="v"></div>
+<script>
+window.show=(o)=>{const v=document.getElementById('v');
+ if(o.hook){v.innerHTML=`<div class="hook"><h1>${o.hook}</h1></div>`;return}
+ v.innerHTML=`<div class="brand"><img src="logo-mark-white.png">flymanta</div><div class="lab"><div class="t">${o.t}</div><div class="p">${o.p}</div></div>`;}
+</script></body></html>
