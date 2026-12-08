@@ -2,23 +2,24 @@
 const P={navy:'#071A21',cream:'#F3EEE4',orange:'#FF9466',deep:'#E06A35',teal:'#0F3A47',teal2:'#2A6271',skin:'#F4C7A1',skin2:'#E9A983',brown:'#B87952',brown2:'#94603F',gold:'#FFC857'};
 function santa(mode='happy'){
  const eyes = mode==='worried'
-  ? `<path d="M158 196 q12 -8 24 0" stroke="${P.navy}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M218 196 q12 -8 24 0" stroke="${P.navy}" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="170" cy="210" r="7" fill="${P.navy}"/><circle cx="230" cy="210" r="7" fill="${P.navy}"/>`
-  : `<path d="M156 206 q14 -16 28 0" stroke="${P.navy}" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M216 206 q14 -16 28 0" stroke="${P.navy}" stroke-width="8" fill="none" stroke-linecap="round"/>`;
+  ? `<path d="M158 202 q12 -8 24 0" stroke="${P.navy}" stroke-width="7" fill="none" stroke-linecap="round"/><path d="M218 202 q12 -8 24 0" stroke="${P.navy}" stroke-width="7" fill="none" stroke-linecap="round"/><circle cx="170" cy="216" r="7" fill="${P.navy}"/><circle cx="230" cy="216" r="7" fill="${P.navy}"/>`
+  : `<path d="M156 214 q14 -14 28 0" stroke="${P.navy}" stroke-width="8" fill="none" stroke-linecap="round"/><path d="M216 214 q14 -14 28 0" stroke="${P.navy}" stroke-width="8" fill="none" stroke-linecap="round"/>`;
  const phone = mode==='phone' ? `<g transform="rotate(-12 280 330)"><rect x="250" y="250" width="86" height="150" rx="16" fill="${P.navy}"/><rect x="258" y="262" width="70" height="120" rx="10" fill="${P.orange}" opacity=".9"/><circle cx="293" cy="300" r="16" fill="${P.cream}" opacity=".9"/><rect x="270" y="330" width="46" height="8" rx="4" fill="${P.cream}" opacity=".8"/><rect x="270" y="346" width="34" height="8" rx="4" fill="${P.cream}" opacity=".6"/></g><rect x="232" y="350" width="84" height="56" rx="28" fill="${P.deep}"/><rect x="232" y="384" width="84" height="18" rx="9" fill="${P.cream}"/>`:'';
  return `<svg viewBox="0 0 400 420" xmlns="http://www.w3.org/2000/svg">
  <path d="M60 420 C60 340 120 300 200 300 C280 300 340 340 340 420Z" fill="${P.deep}"/>
  <path d="M178 300 h44 v120 h-44z" fill="${P.cream}" opacity=".9"/>
- <circle cx="200" cy="200" r="84" fill="${P.skin}"/>
- <circle cx="118" cy="205" r="18" fill="${P.skin2}"/><circle cx="282" cy="205" r="18" fill="${P.skin2}"/>
+ <circle cx="200" cy="214" r="84" fill="${P.skin}"/>
+ <circle cx="118" cy="214" r="18" fill="${P.skin2}"/><circle cx="282" cy="214" r="18" fill="${P.skin2}"/>
  <g fill="${P.cream}"><circle cx="200" cy="300" r="70"/><circle cx="142" cy="262" r="46"/><circle cx="258" cy="262" r="46"/><circle cx="168" cy="318" r="48"/><circle cx="232" cy="318" r="48"/><circle cx="200" cy="352" r="44"/><circle cx="124" cy="226" r="26"/><circle cx="276" cy="226" r="26"/></g>
  <path d="M200 246 C178 228 140 236 136 256 C160 262 186 258 200 250 C214 258 240 262 264 256 C260 236 222 228 200 246Z" fill="#E4DCCB"/>
  <circle cx="200" cy="232" r="17" fill="${P.skin2}"/>
  <circle cx="152" cy="232" r="13" fill="${P.orange}" opacity=".45"/><circle cx="248" cy="232" r="13" fill="${P.orange}" opacity=".45"/>
  ${eyes}
- <path d="M112 150 C120 70 200 40 262 66 C300 82 326 112 340 150 C330 132 312 120 296 120 C280 110 250 104 200 106 C160 108 130 124 112 150Z" fill="${P.orange}"/>
- <path d="M262 66 C300 60 338 76 352 112 C330 100 312 104 300 116Z" fill="${P.deep}"/>
- <circle cx="352" cy="118" r="24" fill="${P.cream}"/>
- <rect x="100" y="132" width="200" height="44" rx="22" fill="${P.cream}"/>
+ <path d="M108 156 C104 84 156 38 220 40 C278 42 314 84 332 136 L352 190 L318 176 C308 158 298 152 292 156 Z" fill="${P.orange}"/>
+ <path d="M262 50 C304 66 334 112 352 190 L318 176 C312 136 296 100 266 74 Z" fill="${P.deep}"/>
+ <circle cx="342" cy="194" r="25" fill="${P.cream}"/>
+ <rect x="94" y="128" width="212" height="50" rx="25" fill="${P.cream}"/>
+ <path d="M150 188 q18 -12 36 0" stroke="${P.cream}" stroke-width="10" fill="none" stroke-linecap="round"/><path d="M214 188 q18 -12 36 0" stroke="${P.cream}" stroke-width="10" fill="none" stroke-linecap="round"/>
  ${phone}
  </svg>`;
 }
