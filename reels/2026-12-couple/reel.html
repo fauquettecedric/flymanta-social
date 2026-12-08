@@ -1,0 +1,158 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;font-weight:600;src:url(space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:SG;font-weight:400;src:url(space-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(inter-latin-500-normal.woff2)}
+html,body{margin:0;background:#071A21}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;background:#071A21;color:#F3EEE4;font-family:In,"Noto Color Emoji",sans-serif}
+#cam{position:absolute;inset:0;transform-origin:50% 45%}
+.L{position:absolute;inset:0;opacity:0}
+.E{font-family:"Noto Color Emoji";font-weight:400}
+h1,.sg{font-family:SG,"Noto Color Emoji";font-weight:600;letter-spacing:-.02em;margin:0}
+.chip{position:absolute;left:90px;top:300px;font-size:40px;letter-spacing:.12em;text-transform:uppercase;color:#FF9466;font-weight:500;background:rgba(255,148,102,.14);padding:14px 30px;border-radius:60px}
+.big{position:absolute;left:90px;right:90px;font-size:92px;line-height:1.06}
+.o{color:#FF9466}
+/* messagerie */
+.chat{position:absolute;left:70px;right:70px;top:430px;height:1060px;background:#0B2C36;border-radius:48px;overflow:hidden}
+.chat .hd{position:absolute;left:0;right:0;top:0;height:120px;background:#0F3A47;display:flex;align-items:center;gap:22px;padding:0 40px;font-family:SG;font-weight:600;font-size:44px;z-index:2}
+.av{width:72px;height:72px;border-radius:50%;background:#FF9466;display:flex;align-items:center;justify-content:center;font-size:40px}
+.feed{position:absolute;left:0;right:0;top:120px;bottom:0}
+.b{position:absolute;max-width:780px;border-radius:44px;padding:30px 42px;font-family:SG,"Noto Color Emoji";font-weight:600;font-size:56px;line-height:1.12;box-sizing:border-box}
+.b.l{left:40px;background:#F3EEE4;color:#071A21;border-bottom-left-radius:12px}
+.b.r{right:40px;background:#FF9466;color:#071A21;border-bottom-right-radius:12px}
+.who{display:block;font-family:In;font-weight:500;font-size:28px;opacity:.6;margin-bottom:6px;letter-spacing:.04em}
+/* split */
+.pane{position:absolute;top:430px;height:820px;width:440px;border-radius:40px;background:#0B2C36;overflow:hidden}
+.pane .t{position:absolute;left:36px;top:30px;font-family:SG;font-weight:600;font-size:46px}
+.tile{position:absolute;width:112px;height:112px;border-radius:24px;background:#123F4C;display:flex;align-items:center;justify-content:center;font-size:66px}
+.sheet{position:absolute;left:30px;right:30px;top:120px;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.sheet div{height:70px;background:#0F3A47;border-radius:6px}
+/* hôtels */
+.hot{position:absolute;top:560px;width:430px;height:560px;border-radius:40px;background:#F3EEE4;color:#071A21;overflow:hidden}
+.hot .ph{height:300px;display:flex;align-items:center;justify-content:center;font-size:150px}
+.hot .nm{padding:26px 30px 0;font-family:SG;font-weight:600;font-size:40px;line-height:1.1}
+.hot .st{padding:10px 34px;font-family:SG;font-weight:600;font-size:52px;color:#E06A35}
+.vs{position:absolute;left:440px;top:740px;width:200px;height:200px;border-radius:50%;background:#071A21;border:8px solid #FF9466;display:flex;align-items:center;justify-content:center;font-family:SG;font-weight:600;font-size:80px;color:#FF9466}
+/* téléphone */
+.phone{position:absolute;left:220px;width:640px;height:1384px;border-radius:84px;background:#02090C;box-shadow:0 60px 140px rgba(0,0,0,.55),0 0 0 4px #1D4552 inset;overflow:hidden}
+.scr{position:absolute;left:18px;top:18px;right:18px;bottom:18px;border-radius:68px;overflow:hidden;background:#F3EEE4}
+.scr img{position:absolute;left:0;top:0;width:100%}
+.notch{position:absolute;left:50%;top:30px;width:170px;height:44px;margin-left:-85px;border-radius:30px;background:#02090C;z-index:3}
+.ripple{position:absolute;border-radius:50%;border:8px solid #FF9466}
+.sun{position:absolute;border-radius:50%;background:#FF9466}
+.heart{position:absolute;font-size:70px}
+.flash{position:absolute;inset:0;background:#FF9466;opacity:0}
+</style></head><body><div id="v"><div id="cam">
+
+<!-- 1. Promesse -->
+<div class="L" id="s1"><div class="chip" id="c1">Léa &amp; Tom · Jour 1</div>
+<h1 class="big" style="top:620px"><span id="l1a" style="display:block">« Cette année,</span><span id="l1b" style="display:block">on organise tout</span><span id="l1c" style="display:block" class="o">à deux. »</span></h1>
+<div class="E" id="e1" style="position:absolute;left:760px;top:1120px;font-size:200px">🥰</div>
+<div id="hearts"></div></div>
+
+<!-- 2. Boucle -->
+<div class="L" id="s2"><div class="chip">Jour 4</div>
+<div class="chat"><div class="hd"><div class="av E">💑</div>Léa ❤️ Tom</div><div class="feed" id="feed2"></div></div></div>
+
+<!-- 3. Elle / Lui -->
+<div class="L" id="s3"><div class="chip">Jour 8</div>
+<div class="pane" id="pl" style="left:70px"><div class="t">Léa</div><div id="tiles"></div>
+<div class="sg" id="cnt3" style="position:absolute;left:36px;bottom:30px;font-size:64px;color:#FF9466">0 idées</div></div>
+<div class="pane" id="pr" style="right:70px"><div class="t">Tom</div><div class="sheet" id="sheet"></div>
+<div class="sg" style="position:absolute;left:30px;top:120px;width:126px;height:70px;background:#F3EEE4;color:#071A21;border-radius:6px;font-size:30px;display:flex;align-items:center;justify-content:center">plage ?<span id="cur" style="display:inline-block;width:3px;height:34px;background:#071A21;margin-left:3px"></span></div>
+<div class="sg" style="position:absolute;left:36px;bottom:30px;font-size:64px;color:#B9C6C8">1 cellule</div></div>
+<h1 class="big" id="t3" style="top:1320px;font-size:70px;text-align:center;left:0;right:0">Même projet.<br><span class="o">Deux méthodes.</span></h1></div>
+
+<!-- 4. Hôtels -->
+<div class="L" id="s4"><div class="chip">Jour 13</div>
+<div class="hot" id="h1" style="left:50px"><div class="ph E" style="background:#7FB3A8">🏊</div><div class="nm">Il a une piscine&nbsp;!</div><div class="st">★ 4,6</div></div>
+<div class="hot" id="h2" style="right:50px"><div class="ph E" style="background:#FFC857">🏨</div><div class="nm">Il est bien placé&nbsp;!</div><div class="st">★ 4,7</div></div>
+<div class="vs" id="vs">VS</div>
+<h1 class="big" id="t4" style="top:1240px;font-size:72px;text-align:center;left:0;right:0">138 avis lus.<br><span class="o">0 réservation.</span></h1></div>
+
+<!-- 5. Le creux -->
+<div class="L" id="s5" style="background:#040F13"><div class="chip" style="color:#B9C6C8;background:rgba(185,198,200,.12)">Jour 19</div>
+<h1 class="big" id="t5" style="top:640px;font-size:88px">Ils envisagent<br>sérieusement<br><span class="o">de rester à la maison.</span></h1>
+<div class="E" id="e5" style="position:absolute;left:0;right:0;text-align:center;top:1200px;font-size:220px">🛋️</div></div>
+
+<!-- 6. Flymanta -->
+<div class="L" id="s6">
+<h1 class="big" id="t6" style="top:250px;font-size:74px;text-align:center;left:0;right:0">Et puis Léa<br>a ouvert <span class="o">Flymanta.</span></h1>
+<div class="chip" id="c6" style="left:50%;transform:translateX(-50%);top:250px;opacity:0;white-space:nowrap">Quelques minutes plus tard…</div>
+<div class="phone" id="ph"><div class="notch"></div><div class="scr"><img id="i3" src="screens/c3-avant.png"><img id="i3b" src="screens/c3-apres.png" style="opacity:0"><img id="io" src="screens/overview.png" style="opacity:0">
+<div class="ripple" id="rp"></div></div></div>
+<div class="flash" id="fl"></div></div>
+
+<!-- 7. Chute -->
+<div class="L" id="s7">
+<div class="chat" style="top:420px;height:760px"><div class="hd"><div class="av E">💑</div>Léa ❤️ Tom</div><div class="feed" id="feed7"></div></div>
+<h1 class="big" id="t7" style="top:1290px;font-size:76px;text-align:center;left:0;right:0">Le seul débat<br><span class="o">qui reste.</span></h1></div>
+
+<!-- 8. Fin -->
+<div class="L" id="s8">
+<div class="L" style="opacity:1;background:radial-gradient(60% 34% at 50% 62%,rgba(255,148,102,.38),transparent 70%)"></div>
+<div class="sun" id="sun" style="left:340px;width:400px;height:400px"></div>
+<svg style="position:absolute;left:0;bottom:0" width="1080" height="560" viewBox="0 0 1080 560" preserveAspectRatio="none"><path d="M0 150 C220 110 430 116 620 140 C800 164 940 160 1080 140 L1080 560 L0 560Z" fill="#0F3A47"/><path d="M0 270 C260 244 520 250 720 270 C880 286 1000 280 1080 272 L1080 560 L0 560Z" fill="#0B2C36"/></svg>
+<img id="manta" src="logo-mark-white.png" style="position:absolute;width:420px;left:330px;top:840px">
+<div style="position:absolute;left:80px;right:80px;top:330px;text-align:center">
+<h1 id="t8" style="font-size:84px;line-height:1.08">Votre voyage,<br>jour par jour,<br><span class="o">en quelques minutes.</span></h1>
+<div id="t8b" style="margin-top:44px;font-size:44px;color:#B9C6C8">Gratuit pendant le lancement<br>sur <span style="color:#F3EEE4;font-weight:500">flymanta.com</span></div></div></div>
+
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const C=x=>x<0?0:x>1?1:x, E=x=>1-Math.pow(1-C(x),3), B=x=>{x=C(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const S={s1:[0,2.6],s2:[2.6,6.2],s3:[6.2,9.4],s4:[9.4,12.6],s5:[12.6,15],s6:[15,22.4],s7:[22.4,25.4],s8:[25.4,99]};
+function vis(id,t){const [a,b]=S[id];const k=C((t-a)/0.18)*(1-C((t-b+0.15)/0.15));$(id).style.opacity=k;$(id).style.display=k>0?'block':'none';return t-a}
+function pop(el,u,d=0.4,dy=60){const k=E(u/d);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`}
+function bounce(el,u,d=0.45){const k=B(u/d);el.style.opacity=C(u/0.12);el.style.transform=`scale(${k})`}
+// cœurs
+for(let i=0;i<9;i++)$('hearts').insertAdjacentHTML('beforeend',`<div class="heart E" id="hh${i}">${i%3?'❤️':'💕'}</div>`);
+// bulles
+function bubbles(feed,list){$(feed).innerHTML=list.map((m,i)=>`<div class="b ${m[0]}" id="${feed}b${i}"><span class="who">${m[0]=='l'?'Léa':'Tom'}</span>${m[1]}</div>`).join('')}
+const M2=[['l','On part où ? 😍',0.15],['r','Je sais pas. Et toi ?',0.75],['l','Je sais pas. Et toi ?',1.3],['r','Je sais pas. Et toi ?',1.8],['l','Je sais pas. Et t…',2.25],['r','😐',2.7]];
+const M7=[['r','OK… c\'est parfait. 😳',0.15],['l','Par contre…<br>qui conduit ? 😇',0.95]];
+bubbles('feed2',M2); bubbles('feed7',M7);
+function feed(feed,list,u,gap=36){let y=40;const H=$(feed).clientHeight;const shown=[];list.forEach((m,i)=>{const el=$(feed+'b'+i);const k=u-m[2];if(k<0){el.style.opacity=0;return}shown.push([el,k,y]);y+=el.offsetHeight+gap});
+ const over=Math.max(0,y-H+20);shown.forEach(([el,k,yy])=>{const e=B(k/0.35);el.style.opacity=C(k/0.1);el.style.top=(yy-over)+'px';el.style.transform=`scale(${0.6+0.4*e})`;el.style.transformOrigin=el.classList.contains('l')?'0% 100%':'100% 100%'})}
+// tuiles
+const EM=['🏝️','🏛️','🍝','⛰️','🌋','🍷','🏰','🌅','🛶','🎡','🐬','🥐'];
+EM.forEach((e,i)=>$('tiles').insertAdjacentHTML('beforeend',`<div class="tile E" id="ti${i}" style="left:${36+(i%3)*128}px;top:${120+Math.floor(i/3)*126}px">${e}</div>`));
+for(let i=0;i<27;i++)$('sheet').insertAdjacentHTML('beforeend','<div></div>');
+function render(t){
+ const cam=$('cam'); let z=1,sx=0,sy=0;
+ // 1
+ let u=vis('s1',t); pop($('c1'),u); pop($('l1a'),u-0.15,0.35); pop($('l1b'),u-0.4,0.35); pop($('l1c'),u-0.65,0.35); bounce($('e1'),u-1.0);
+ for(let i=0;i<9;i++){const k=u-1.05-i*0.08;const h=$('hh'+i);h.style.opacity=k>0?C(1.4-k):0;h.style.left=(560+((i*137)%420))+'px';h.style.top=(1250-k*420-(i%3)*40)+'px';h.style.transform=`rotate(${(i%2?1:-1)*15}deg)`}
+ if(u<2.6) z+=0.04*C(u/2.6);
+ // 2
+ u=vis('s2',t); feed('feed2',M2,u); if(u>0&&u<3.6) z+=0.05*C(u/3.4);
+ // 3
+ u=vis('s3',t); pop($('pl'),u,0.35,80); pop($('pr'),u-0.1,0.35,80);
+ const nt=Math.floor(C((u-0.3)/1.8)*EM.length); EM.forEach((e,i)=>{const el=$('ti'+i);const k=u-0.3-i*0.1;el.style.opacity=C(k/0.1);el.style.transform=`scale(${k>0?B(k/0.3):0.2})`});
+ $('cnt3').textContent=Math.min(147,Math.round(C((u-0.3)/2.0)*147))+' idées'; $('cur').style.opacity=Math.floor(u*2.5)%2?0:1; pop($('t3'),u-1.6,0.35);
+ // 4
+ u=vis('s4',t); const a=E((u-0.05)/0.35), b2=E((u-0.25)/0.35); $('h1').style.transform=`translateX(${(1-a)*-600}px) rotate(${-4*a}deg)`; $('h2').style.transform=`translateX(${(1-b2)*600}px) rotate(${4*b2}deg)`;
+ bounce($('vs'),u-0.55,0.35); pop($('t4'),u-1.3,0.35);
+ if(u>0.5&&u<1.1){sx=Math.sin(u*90)*14;sy=Math.cos(u*70)*10}
+ // 5
+ u=vis('s5',t); pop($('t5'),u-0.25,0.6,30); pop($('e5'),u-1.1,0.5,40); if(u>0&&u<2.4) z+=0.06*C(u/2.4);
+ // 6
+ u=vis('s6',t); $('fl').style.opacity=u>0?1-C(u/0.35):0; pop($('t6'),u-0.05,0.35);
+ const p=E((u-0.6)/0.6); const ph=$('ph'); ph.style.top=(1920-p*(1920-500))+'px'; $('i3b').style.opacity=u>1.65?1:0;
+ // tap sur « Romantique »
+ const tp=u-1.6; const rp=$('rp'); const sc=604/780; rp.style.left=(388*sc-60-tp*140)+'px'; rp.style.top=(1150*sc-60-tp*140)+'px'; rp.style.width=rp.style.height=(120+tp*280)+'px'; rp.style.opacity=tp>0&&tp<0.5?1-tp/0.5:0;
+ // passage à l'itinéraire
+ const sw=u-2.4; $('t6').style.opacity=u<2.2?$('t6').style.opacity:1-C((u-2.2)/0.25); const c6=$('c6'); c6.style.opacity=C(sw/0.25)*(1-C((u-6.9)/0.3));
+ $('io').style.opacity=C(sw/0.15); const scrMax=5838*sc-1348; $('io').style.transform=`translateY(${-E((sw-0.9)/3.9)*Math.min(scrMax,3300)}px)`; $('io').style.transition='none';
+ if(u>0&&u<0.5) z+=0.05*(1-u/0.5);
+ // 7
+ u=vis('s7',t); feed('feed7',M7,u); pop($('t7'),u-1.6,0.35);
+ // 8
+ u=vis('s8',t); const r=E(u/1.4); $('sun').style.top=(1560-r*420)+'px';
+ const m=E((u-0.3)/1.2); const mt=$('manta'); mt.style.transform=`translate(${(1-m)*-520}px,${(1-m)*120}px)`; mt.style.opacity=m;
+ pop($('t8'),u-0.5); pop($('t8b'),u-1.1);
+ cam.style.transform=`translate(${sx}px,${sy}px) scale(${z})`;
+}
+window.render=render; render(0);
+</script></body></html>

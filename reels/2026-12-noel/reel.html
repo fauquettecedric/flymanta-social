@@ -1,0 +1,157 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;font-weight:600;src:url(space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:SG;font-weight:400;src:url(space-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(inter-latin-500-normal.woff2)}
+html,body{margin:0;background:#071A21}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;background:#071A21;color:#F3EEE4;font-family:In,"Noto Color Emoji",sans-serif}
+#cam{position:absolute;inset:0;transform-origin:50% 45%}
+.L{position:absolute;inset:0;opacity:0}
+.E{font-family:"Noto Color Emoji";font-weight:400}
+h1,.sg{font-family:SG,"Noto Color Emoji";font-weight:600;letter-spacing:-.02em;margin:0}
+.chip{position:absolute;left:90px;top:300px;font-size:40px;letter-spacing:.12em;text-transform:uppercase;color:#FF9466;font-weight:500;background:rgba(255,148,102,.14);padding:14px 30px;border-radius:60px}
+.big{position:absolute;left:90px;right:90px;font-size:92px;line-height:1.06}
+.o{color:#FF9466}.r{color:#FF6B5B}
+.flake{position:absolute;border-radius:50%;background:#F3EEE4}
+/* liste */
+.scroll{position:absolute;left:110px;right:110px;top:440px;height:980px;background:#F3EEE4;color:#071A21;border-radius:30px;overflow:hidden;box-shadow:0 40px 100px rgba(0,0,0,.45)}
+.scroll .hd{position:absolute;left:0;right:0;top:0;height:150px;background:#E9E1D2;display:flex;align-items:center;padding:0 50px;font-family:SG;font-weight:600;font-size:52px;z-index:2;gap:20px}
+.scroll .it{position:absolute;left:50px;right:50px;height:96px;border-bottom:2px dashed rgba(7,26,33,.18);display:flex;align-items:center;gap:24px;font-family:SG;font-weight:600;font-size:46px}
+.scroll .it .ck{width:44px;height:44px;border-radius:10px;border:4px solid #C7BFAF;box-sizing:border-box;flex:none}
+/* messagerie */
+.chat{position:absolute;left:70px;right:70px;top:430px;height:1000px;background:#0B2C36;border-radius:48px;overflow:hidden}
+.chat .hd{position:absolute;left:0;right:0;top:0;height:120px;background:#0F3A47;display:flex;align-items:center;gap:22px;padding:0 40px;font-family:SG;font-weight:600;font-size:44px;z-index:2}
+.av{width:72px;height:72px;border-radius:50%;background:#C8433A;display:flex;align-items:center;justify-content:center;font-size:42px}
+.feed{position:absolute;left:0;right:0;top:120px;bottom:0}
+.b{position:absolute;max-width:780px;border-radius:44px;padding:30px 42px;font-family:SG,"Noto Color Emoji";font-weight:600;font-size:54px;line-height:1.12;box-sizing:border-box}
+.b.l{left:40px;background:#F3EEE4;color:#071A21;border-bottom-left-radius:12px}
+.b.r{right:40px;background:#FF9466;color:#071A21;border-bottom-right-radius:12px}
+.who{display:block;font-family:In;font-weight:500;font-size:28px;opacity:.6;margin-bottom:6px;letter-spacing:.04em}
+/* notifications */
+.nt{position:absolute;left:80px;right:80px;height:190px;border-radius:40px;background:rgba(243,238,228,.96);color:#071A21;display:flex;align-items:center;gap:30px;padding:0 40px;box-sizing:border-box;box-shadow:0 30px 60px rgba(0,0,0,.4)}
+.nt .ic{font-size:84px;flex:none}
+.nt .tx{font-family:SG;font-weight:600;font-size:44px;line-height:1.12}
+.nt .tx small{display:block;font-family:In;font-weight:500;font-size:28px;opacity:.55;letter-spacing:.04em;margin-bottom:4px}
+/* téléphone */
+.phone{position:absolute;left:220px;width:640px;height:1384px;border-radius:84px;background:#02090C;box-shadow:0 60px 140px rgba(0,0,0,.55),0 0 0 4px #1D4552 inset;overflow:hidden}
+.scr{position:absolute;left:18px;top:18px;right:18px;bottom:18px;border-radius:68px;overflow:hidden;background:#F3EEE4;color:#071A21}
+.notch{position:absolute;left:50%;top:30px;width:170px;height:44px;margin-left:-85px;border-radius:30px;background:#02090C;z-index:3}
+.ph-hd{position:absolute;left:0;right:0;top:0;height:400px;background:#071A21;color:#F3EEE4;overflow:hidden}
+.pchip{display:inline-block;background:#fff;border:3px solid #E3DCCD;border-radius:40px;padding:8px 14px;font-family:SG;font-weight:600;font-size:22px;margin:0 6px 10px 0;color:#071A21}
+.mapc{position:absolute;left:28px;right:28px;top:490px;height:300px;border-radius:30px;background:#0B2C36;overflow:hidden}
+.row{position:absolute;left:28px;right:28px;height:80px;display:flex;align-items:center;gap:18px;border-bottom:2px solid rgba(7,26,33,.08);font-size:27px}
+.row b{font-family:SG;font-weight:600;font-size:28px;color:#E06A35;width:96px;flex:none}
+.row span{font-family:SG,"Noto Color Emoji";font-weight:600;font-size:30px}
+.row i{font-style:normal;color:#5B6B70;font-size:24px;margin-left:auto}
+.sun{position:absolute;border-radius:50%;background:#FF9466}
+.flash{position:absolute;inset:0;background:#FF9466;opacity:0}
+</style></head><body><div id="v"><div id="cam">
+
+<!-- 1 -->
+<div class="L" id="s1"><div class="chip" id="c1">24 décembre · 18h02</div>
+<h1 class="big" style="top:600px"><span id="l1a" style="display:block">Le Père Noël</span><span id="l1b" style="display:block">n'a toujours pas</span><span id="l1c" style="display:block" class="o">prévu son trajet.</span></h1>
+<div class="E" id="e1" style="position:absolute;left:700px;top:1080px;font-size:240px">🎅</div></div>
+
+<!-- 2 -->
+<div class="L" id="s2"><div class="chip">La liste</div>
+<div class="scroll"><div class="hd"><span class="E">📜</span>Arrêts · 2026</div><div id="items"></div></div>
+<div class="sg" id="cnt2" style="position:absolute;left:0;right:0;text-align:center;top:1460px;font-size:96px;color:#FF9466">0</div>
+<div class="sg" style="position:absolute;left:0;right:0;text-align:center;top:1580px;font-size:44px;color:#B9C6C8">adresses à visiter</div></div>
+
+<!-- 3 -->
+<div class="L" id="s3"><div class="chip">20h15</div>
+<div class="chat"><div class="hd"><div class="av E">🧝</div>Lutin en chef</div><div class="feed" id="feed3"></div></div></div>
+
+<!-- 4 -->
+<div class="L" id="s4"><div class="chip">22h30</div><div id="nts"></div></div>
+
+<!-- 5 -->
+<div class="L" id="s5" style="background:#040F13"><div class="chip" style="color:#B9C6C8;background:rgba(185,198,200,.12)">23h47</div>
+<div class="E" id="e5" style="position:absolute;left:0;right:0;text-align:center;top:560px;font-size:200px">🎅</div>
+<h1 class="big" id="t5" style="top:880px;font-size:90px;text-align:center;left:0;right:0">« Il n'y a pas<br>une appli<br><span class="o">pour ça&nbsp;? »</span></h1></div>
+
+<!-- 6 -->
+<div class="L" id="s6">
+<h1 class="big" id="t6" style="top:250px;font-size:74px;text-align:center;left:0;right:0">Tournée prête.<br><span class="o">Jour par jour.</span> Enfin, nuit.</h1>
+<div class="phone" id="ph"><div class="notch"></div><div class="scr">
+ <div class="ph-hd"><div class="sun" style="left:400px;top:210px;width:190px;height:190px"></div>
+  <svg style="position:absolute;left:0;bottom:0" width="604" height="120" viewBox="0 0 604 120" preserveAspectRatio="none"><path d="M0 40 C150 10 300 20 420 40 C500 52 560 50 604 40 L604 120 L0 120Z" fill="#0F3A47"/></svg>
+  <div style="position:absolute;left:40px;top:110px;font-family:SG;font-weight:600;font-size:22px;letter-spacing:.14em;color:#FF9466">VOTRE ITINÉRAIRE</div>
+  <div style="position:absolute;left:40px;top:150px;width:360px;font-family:SG;font-weight:400;font-size:46px;line-height:1.08">Tournée de Noël&nbsp;: une nuit, le monde entier</div></div>
+ <div style="position:absolute;left:24px;right:10px;top:418px;white-space:nowrap" id="pchips"><span class="pchip">🌍 Monde entier</span><span class="pchip">🦌 9 rennes</span><span class="pchip">🍪 Cookies</span></div>
+ <div class="mapc"><svg width="548" height="300" viewBox="0 10 548 310">
+  <g fill="#0F3A47"><path d="M40 90 C70 60 140 60 170 90 C190 120 150 160 120 170 C90 180 60 150 40 120Z"/><path d="M110 190 C140 190 160 230 150 280 C140 310 120 300 110 270Z"/><path d="M250 70 C290 50 340 60 350 90 C360 120 320 130 300 140 C330 170 320 230 290 250 C270 230 260 180 250 150Z"/><path d="M370 70 C430 50 510 70 520 110 C520 150 470 160 430 150 C400 140 370 110 370 70Z"/><path d="M450 230 C480 220 510 240 500 270 C480 285 450 270 450 230Z"/></g>
+  <path id="route" d="M300 40 C310 60 300 80 285 95 C240 110 180 100 140 115 C120 150 130 200 135 245 C200 230 260 200 310 170 C380 150 440 120 480 105 C500 160 490 220 475 250 C420 200 360 90 300 40" fill="none" stroke="#FF9466" stroke-width="5" stroke-dasharray="10 10"/>
+  <circle id="sl" r="13" fill="#FFC857" stroke="#fff" stroke-width="3"/>
+ </svg></div>
+ <div id="rows"></div>
+</div></div>
+<div class="flash" id="fl"></div></div>
+
+<!-- 7 -->
+<div class="L" id="s7">
+<h1 class="big" id="t7" style="top:560px;font-size:92px">Le 25 au matin,<br><span class="o">il était même<br>en avance.</span></h1>
+<div class="sg" id="t7b" style="position:absolute;left:90px;top:1000px;font-size:52px;color:#B9C6C8">Et les rennes ont eu leur pause.</div>
+<div class="E" id="e7" style="position:absolute;left:0;right:0;text-align:center;top:1160px;font-size:200px">🦌☕</div></div>
+
+<!-- 8 -->
+<div class="L" id="s8">
+<div class="L" style="opacity:1;background:radial-gradient(60% 34% at 50% 62%,rgba(255,148,102,.38),transparent 70%)"></div>
+<div class="sun" id="sun" style="left:340px;width:400px;height:400px"></div>
+<svg style="position:absolute;left:0;bottom:0" width="1080" height="560" viewBox="0 0 1080 560" preserveAspectRatio="none"><path d="M0 150 C220 110 430 116 620 140 C800 164 940 160 1080 140 L1080 560 L0 560Z" fill="#0F3A47"/><path d="M0 270 C260 244 520 250 720 270 C880 286 1000 280 1080 272 L1080 560 L0 560Z" fill="#0B2C36"/></svg>
+<img id="manta" src="logo-mark-white.png" style="position:absolute;width:420px;left:330px;top:840px">
+<div style="position:absolute;left:80px;right:80px;top:330px;text-align:center">
+<h1 id="t8" style="font-size:96px;line-height:1.08">Joyeuses fêtes&nbsp;!</h1>
+<div id="t8b" style="margin-top:40px;font-size:46px;line-height:1.3;color:#B9C6C8">Et pour vos voyages 2027,<br>votre itinéraire jour par jour<br>sur <span style="color:#F3EEE4;font-weight:500">flymanta.com</span></div></div></div>
+
+<div id="snow"></div>
+</div></div>
+<script>
+const $=id=>document.getElementById(id);
+const C=x=>x<0?0:x>1?1:x, E=x=>1-Math.pow(1-C(x),3), B=x=>{x=C(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2)};
+const S={s1:[0,2.8],s2:[2.8,5.8],s3:[5.8,9.2],s4:[9.2,12.2],s5:[12.2,13.6],s6:[13.6,20.6],s7:[20.6,23.2],s8:[23.2,99]};
+function vis(id,t){const [a,b]=S[id];const k=C((t-a)/0.18)*(1-C((t-b+0.15)/0.15));$(id).style.opacity=k;$(id).style.display=k>0?'block':'none';return t-a}
+function pop(el,u,d=0.4,dy=60){const k=E(u/d);el.style.opacity=k;el.style.transform=`translateY(${(1-k)*dy}px)`}
+function bounce(el,u,d=0.45){const k=B(u/d);el.style.opacity=C(u/0.12);el.style.transform=`scale(${k})`}
+// neige
+const FL=[];for(let i=0;i<70;i++){const s=4+((i*37)%10);FL.push({x:(i*157)%1080,y:(i*263)%1920,s,v:60+s*14,w:(i%7)*0.3});$('snow').insertAdjacentHTML('beforeend',`<div class="flake" id="f${i}" style="width:${s}px;height:${s}px;opacity:${0.35+(i%5)*0.12}"></div>`)}
+// liste
+const ITEMS=['Paris','Lyon','Chez Mamie Jeannine','Tokyo','Le chien du voisin','Montréal','Bordeaux','Ta tante qui reçoit tout le monde','Le Cap','Lille','Reykjavik','Ton collègue Kevin','Sydney','Marseille','Chez les cousins','Nantes','Rio','Le village d\'à côté','Oslo','Strasbourg','Toulouse','Quelque part en Bretagne'];
+ITEMS.forEach((x,i)=>$('items').insertAdjacentHTML('beforeend',`<div class="it" id="it${i}" style="top:${170+i*96}px"><div class="ck"></div>${x}</div>`));
+// bulles
+const M3=[['l','On passe par où cette année ?',0.15],['r','Comme d\'hab.<br>Au feeling. 🎅',0.9],['l','L\'an dernier, on a fait 3 fois le tour de Clermont-Ferrand.',1.75]];
+$('feed3').innerHTML=M3.map((m,i)=>`<div class="b ${m[0]}" id="feed3b${i}"><span class="who">${m[0]=='l'?'Lutin en chef':'Père Noël'}</span>${m[1]}</div>`).join('');
+function feed(f,list,u,gap=36){let y=40;list.forEach((m,i)=>{const el=$(f+'b'+i);const k=u-m[2];if(k<0){el.style.opacity=0;return}const e=B(k/0.35);el.style.opacity=C(k/0.1);el.style.top=y+'px';el.style.transform=`scale(${0.6+0.4*e})`;el.style.transformOrigin=el.classList.contains('l')?'0% 100%':'100% 100%';y+=el.offsetHeight+gap})}
+// notifications
+const NT=[['🦌','Les rennes','Pause obligatoire toutes les 2&nbsp;h.'],['❄️','Météo','Tempête de neige sur la Norvège.'],['🍪','Stock','Cookies : niveau critique.'],['🛷','Traîneau','Dernière révision : 1987.']];
+NT.forEach((n,i)=>$('nts').insertAdjacentHTML('beforeend',`<div class="nt" id="nt${i}" style="top:${470+i*230}px"><div class="ic E">${n[0]}</div><div class="tx"><small>${n[1].toUpperCase()}</small>${n[2]}</div></div>`));
+// lignes d'itinéraire
+const RW=[['23:00','Laponie','départ 🛷'],['23:41','Paris','cookies 🍪'],['01:15','New York','verre de lait 🥛'],['03:30','Rio','coup de soleil ☀️'],['05:10','Tokyo','pause rennes ☕'],['06:58','Retour','dodo 😴']];
+RW.forEach((r,i)=>$('rows').insertAdjacentHTML('beforeend',`<div class="row" id="rw${i}" style="top:${810+i*80}px"><b>${r[0]}</b><span>${r[1]}</span><i>${r[2]}</i></div>`));
+const route=$('route'), L=route.getTotalLength();
+function render(t){
+ const cam=$('cam'); let z=1,sx=0,sy=0;
+ FL.forEach((f,i)=>{const el=$('f'+i);el.style.left=((f.x+Math.sin(t*1.3+f.w*5)*30)%1080)+'px';el.style.top=((f.y+t*f.v)%1960-20)+'px'});
+ let u=vis('s1',t); pop($('c1'),u); pop($('l1a'),u-0.15,0.35); pop($('l1b'),u-0.4,0.35); pop($('l1c'),u-0.65,0.35); bounce($('e1'),u-1.1); if(u<2.8) z+=0.04*C(u/2.8);
+ u=vis('s2',t); const sc=Math.max(0,(u-0.4))*(u>0.4?1:0); const off=Math.pow(C((u-0.3)/2.6),1.6)*(ITEMS.length*96-700);
+ ITEMS.forEach((x,i)=>{$('it'+i).style.transform=`translateY(${-off}px)`});
+ $('cnt2').textContent=Math.round(Math.pow(C((u-0.2)/2.4),2)*2147000000).toLocaleString('fr-FR');
+ u=vis('s3',t); feed('feed3',M3,u);
+ u=vis('s4',t); NT.forEach((n,i)=>{const el=$('nt'+i);const k=E((u-0.1-i*0.45)/0.3);el.style.opacity=C((u-0.1-i*0.45)/0.08);el.style.transform=`translateY(${(1-k)*-160}px) scale(${0.9+0.1*k})`});
+ if(u>1.4&&u<2.4){const w=(u-1.4);sx=Math.sin(u*80)*12*(1-w);sy=Math.cos(u*65)*9*(1-w)}
+ u=vis('s5',t); bounce($('e5'),u-0.1,0.4); pop($('t5'),u-0.35,0.35,30); if(u>0&&u<1.4) z+=0.05*C(u/1.4);
+ u=vis('s6',t); $('fl').style.opacity=u>0?1-C(u/0.35):0; pop($('t6'),u-0.2,0.35);
+ const p=E((u-0.25)/0.6); $('ph').style.top=(1920-p*(1920-500))+'px';
+ $('pchips').querySelectorAll('.pchip').forEach((c,i)=>{const k=u-0.9-i*0.18;c.style.opacity=C(k/0.1);c.style.transform=`scale(${k>0?B(k/0.3):0.5})`});
+ const rk=C((u-1.6)/3.2); route.setAttribute('stroke-dashoffset',0); route.style.strokeDasharray=`${rk*L} ${L}`;
+ const pt=route.getPointAtLength(rk*L); $('sl').setAttribute('cx',pt.x); $('sl').setAttribute('cy',pt.y);
+ RW.forEach((r,i)=>{const k=u-1.8-i*0.5;pop($('rw'+i),k,0.3,30)});
+ if(u>0&&u<0.5) z+=0.05*(1-u/0.5);
+ u=vis('s7',t); pop($('t7'),u-0.1,0.4); pop($('t7b'),u-0.9,0.35); bounce($('e7'),u-1.3,0.4);
+ u=vis('s8',t); const r=E(u/1.4); $('sun').style.top=(1560-r*420)+'px';
+ const m=E((u-0.3)/1.2); const mt=$('manta'); mt.style.transform=`translate(${(1-m)*-520}px,${(1-m)*120}px)`; mt.style.opacity=m;
+ pop($('t8'),u-0.5); pop($('t8b'),u-1.1);
+ cam.style.transform=`translate(${sx}px,${sy}px) scale(${z})`;
+}
+window.render=render; render(0);
+</script></body></html>
