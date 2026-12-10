@@ -1,0 +1,25 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Carte de code LinkedIn « Sous le capot » : 540 × 675 rendu en ×2 = 1080 × 1350.
+     Copier dans semaines/<lundi>/, changer l'épisode, le titre et le code (15 lignes max).
+     Mots en orange : <o>…</o> ; commentaires : <c>…</c>. Rendu : node templates/render.mjs <html> <dossier> -->
+<style>
+@font-face{font-family:SG;font-weight:400;src:url(../../templates/fonts/space-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(../../templates/fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(../../templates/fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(../../templates/fonts/inter-latin-500-normal.woff2)}
+body{margin:0;background:#333;padding:20px}
+.s{position:relative;width:540px;height:675px;overflow:hidden;background:#071A21;color:#F3EEE4;font-family:In,sans-serif}
+.tag{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466;font-weight:500}
+h1{font-family:SG;font-weight:600;letter-spacing:-.02em;margin:12px 0 0;font-size:34px;line-height:1.1}
+.code{position:absolute;left:24px;right:24px;top:170px;background:#0B2C36;border:1px solid #0F3A47;border-radius:14px;padding:18px 16px;font-family:"DejaVu Sans Mono",monospace;font-size:12.6px;line-height:1.75;white-space:pre;color:#E3E8E8}
+.code .bar{display:flex;gap:6px;margin-bottom:12px}.code .bar i{width:9px;height:9px;border-radius:50%;background:#2A6271}
+o{color:#FF9466}c{color:#6F9AA5}
+.foot{position:absolute;left:32px;right:32px;bottom:28px;display:flex;justify-content:space-between;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#B9C6C8}
+.note{position:absolute;left:32px;right:32px;font-size:16px;line-height:1.45;color:#C9D3D4}
+img{position:absolute;right:30px;top:36px;width:70px;opacity:.9}
+</style></head><body>
+<div class="s" id="linkedin-N"><img src="../../templates/logo-mark-white.png">
+<div style="position:absolute;left:32px;right:120px;top:40px"><div class="tag">Sous le capot · épisode N</div><h1>Titre de l'épisode</h1></div>
+<div class="code"><div class="bar"><i></i><i></i><i></i></div><c>// code ici</c></div>
+<div class="foot"><span>flymanta.com</span><span>fichier.ts</span></div></div>
+</body></html>

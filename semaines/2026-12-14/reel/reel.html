@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;font-weight:600;src:url(../../../templates/fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:SG;font-weight:400;src:url(../../../templates/fonts/space-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(../../../templates/fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(../../../templates/fonts/inter-latin-500-normal.woff2)}
+html,body{margin:0;background:#071A21}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;background:#071A21;color:#F3EEE4;font-family:In,sans-serif}
+.layer{position:absolute;inset:0}
+.sun{position:absolute;border-radius:50%;background:#FF9466}
+.glow{position:absolute;inset:0}
+h1{font-family:SG;font-weight:600;letter-spacing:-.02em;margin:0}
+.tag{font-size:30px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466;font-weight:500}
+.word{display:inline-block}
+.row{position:absolute;left:90px;right:90px;display:flex;gap:34px;align-items:flex-start}
+.row b{font-family:SG;font-weight:600;font-size:30px;color:#FF9466;min-width:150px;padding-top:4px}
+.row h3{margin:0 0 2px;font-family:SG;font-weight:600;font-size:40px}
+.row span{font-size:27px;color:#B9C6C8;line-height:1.25}
+</style></head><body><div id="v">
+
+<!-- Scene 1: hook -->
+<div class="layer" id="s1">
+  <div class="glow" id="g1"></div>
+  <div class="sun" id="sun1" style="left:340px;width:400px;height:400px"></div>
+  <svg style="position:absolute;left:0;bottom:0" width="1080" height="560" viewBox="0 0 1080 560" preserveAspectRatio="none"><path d="M0 150 C220 110 430 116 620 140 C800 164 940 160 1080 140 L1080 560 L0 560Z" fill="#0F3A47"/><path d="M0 270 C260 244 520 250 720 270 C880 286 1000 280 1080 272 L1080 560 L0 560Z" fill="#0B2C36"/></svg>
+  <div style="position:absolute;left:90px;right:90px;top:340px">
+    <div class="tag" id="t1tag">Roadtrip en famille · France</div>
+    <h1 id="t1" style="font-size:104px;line-height:1.04;margin-top:30px"><span class="word">Les</span> <span class="word">châteaux</span><br><span class="word">de</span> <span class="word">la</span> <span class="word">Loire</span><br><span class="word" style="color:#FF9466">en</span> <span class="word" style="color:#FF9466">4</span> <span class="word" style="color:#FF9466">jours</span></h1>
+  </div>
+</div>
+
+<!-- Scene 2: map -->
+<div class="layer" id="s2" style="opacity:0">
+  <div style="position:absolute;left:90px;right:90px;top:240px">
+    <div class="tag">Châteaux de la Loire · 4 jours</div>
+    <h1 id="h2a" style="font-size:60px;line-height:1.1;margin-top:16px;position:absolute">Deux châteaux par jour,<br>pas plus.</h1>
+    <h1 id="h2b" style="font-size:60px;line-height:1.1;margin-top:16px;position:absolute;opacity:0">Et du temps pour pédaler le long de la Loire 🚲</h1>
+  </div>
+  <svg id="map" style="position:absolute;left:0;top:450px" width="1080" height="640" viewBox="0 0 1080 640">
+    <defs><linearGradient id="sea" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B2C36"/><stop offset="1" stop-color="#071A21"/></linearGradient></defs>
+    <rect width="1080" height="640" fill="url(#sea)" rx="0"/>
+    <path id="land" fill="#123F4C"/><g fill="none" stroke="#2A6271" stroke-linecap="round"><path id="loire" stroke-width="12"/><path id="cher" stroke-width="8"/></g>
+    <g id="routes" fill="none" stroke="#FF9466" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path id="rt0"/><path id="rt1"/><path id="rt2"/><path id="rt3"/></g>
+    <g id="pins"></g><circle id="head" r="13" fill="#F3EEE4" opacity="0"/>
+  </svg>
+  <div id="rows"></div>
+</div>
+
+<!-- Scene 3: end -->
+<div class="layer" id="s3" style="opacity:0">
+  <div class="glow" style="background:radial-gradient(60% 34% at 50% 62%,rgba(255,148,102,.38),transparent 70%)"></div>
+  <div class="sun" id="sun3" style="left:340px;top:980px;width:400px;height:400px"></div>
+  <svg style="position:absolute;left:0;bottom:0" width="1080" height="560" viewBox="0 0 1080 560" preserveAspectRatio="none"><path d="M0 150 C220 110 430 116 620 140 C800 164 940 160 1080 140 L1080 560 L0 560Z" fill="#0F3A47"/><path d="M0 270 C260 244 520 250 720 270 C880 286 1000 280 1080 272 L1080 560 L0 560Z" fill="#0B2C36"/></svg>
+  <img id="manta" src="../../../templates/logo-mark-white.png" style="position:absolute;width:420px;left:310px;top:830px">
+  <div style="position:absolute;left:90px;right:90px;top:330px;text-align:center">
+    <h1 id="t3" style="font-size:84px;line-height:1.08">Votre itinéraire<br>jour par jour,<br>à votre rythme.</h1>
+    <div id="t3b" style="margin-top:40px;font-size:40px;color:#B9C6C8">Créez le vôtre sur <span style="color:#F3EEE4;font-weight:500">flymanta.com</span></div>
+  </div>
+</div>
+</div>
+<script>
+const X=l=>30+(l-0.62)*880, Y=a=>30+(47.72-a)*1250;
+function smooth(pts){let d=`M${pts[0][0]} ${pts[0][1]}`;for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;d+=` C${p1[0]+(p2[0]-p0[0])/6} ${p1[1]+(p2[1]-p0[1])/6} ${p2[0]-(p3[0]-p1[0])/6} ${p2[1]-(p3[1]-p1[1])/6} ${p2[0]} ${p2[1]}`}return d}
+const P=pts=>pts.map(([l,a])=>[X(l),Y(a)]);
+document.getElementById('land').setAttribute('d','M0 0 H1080 V640 H0 Z');
+document.getElementById('loire').setAttribute('d',smooth(P([[0.55,47.38],[0.69,47.39],[0.85,47.40],[0.98,47.415],[1.08,47.45],[1.18,47.48],[1.26,47.54],[1.33,47.585],[1.42,47.64],[1.48,47.655],[1.60,47.72],[1.75,47.83]])));
+document.getElementById('cher').setAttribute('d',smooth(P([[0.55,47.36],[0.70,47.355],[0.85,47.33],[0.99,47.325],[1.07,47.33],[1.18,47.34],[1.30,47.30],[1.40,47.27],[1.70,47.24]])));
+const stops=[
+ {n:'Chambord',d:'J1',a:"L'escalier à double révolution",lon:1.517,lat:47.616,lx:0,ly:-40},
+ {n:'Chenonceau',d:'J2',a:'Le château sur le Cher · vélo',lon:1.070,lat:47.325,lx:0,ly:62},
+ {n:'Amboise',d:'J3',a:'Le Clos Lucé · 18 min de route',lon:0.982,lat:47.413,lx:-10,ly:-40},
+ {n:'Cheverny',d:'J4',a:'Visite ludique et vélo dans le parc',lon:1.458,lat:47.50,lx:0,ly:62},
+ {n:"Blois",d:"Fin",a:"Et le train du retour",lon:1.335,lat:47.586,lx:-60,ly:-30}];
+const wp=[[[1.517,47.616],[1.42,47.43],[1.22,47.33],[1.07,47.325]],[[1.07,47.325],[1.02,47.37],[0.982,47.413]],[[0.982,47.413],[1.22,47.44],[1.458,47.50]],[[1.458,47.50],[1.40,47.55],[1.335,47.586]]].map(P);
+const segD=wp.map(smooth);
+const pins=document.getElementById('pins');
+stops.forEach((s,i)=>{const x=X(s.lon),y=Y(s.lat);pins.insertAdjacentHTML('beforeend',`<g id="p${i}" opacity="0"><circle cx="${x}" cy="${y}" r="30" fill="#FF9466" opacity=".25" id="pr${i}"/><circle cx="${x}" cy="${y}" r="15" fill="#FF9466" stroke="#071A21" stroke-width="5"/><text x="${x+s.lx}" y="${y+s.ly}" text-anchor="middle" font-family="SG" font-weight="600" font-size="38" fill="#F3EEE4">${s.n}</text></g>`)});
+document.getElementById('map').insertAdjacentHTML('afterbegin','');
+document.getElementById('map').insertAdjacentHTML('beforeend','<text x="60" y="'+(Y(47.405)-22)+'" font-family="In" font-size="24" fill="#5E8A95" letter-spacing="6">LA LOIRE</text><text x="760" y="'+(Y(47.29)+44)+'" font-family="In" font-size="22" fill="#5E8A95" letter-spacing="6">LE CHER</text>');
+const rows=document.getElementById('rows');
+stops.forEach((s,i)=>rows.insertAdjacentHTML('beforeend',`<div class="row" id="r${i}" style="top:${1120+i*96}px;opacity:0"><b>${s.d}</b><div><h3>${s.n}</h3><span>${s.a}</span></div></div>`));
+const tmp=document.createElementNS('http://www.w3.org/2000/svg','path');document.getElementById('map').appendChild(tmp);
+const segLen=segD.map(d=>{tmp.setAttribute('d',d);return tmp.getTotalLength()});tmp.remove();
+const ease=x=>x<0?0:x>1?1:1-Math.pow(1-x,3);
+const io=(x)=>x<0?0:x>1?1:x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const clamp=x=>x<0?0:x>1?1:x;
+const appear=[3.3,5.3,7.3,9.3,11.3], seg=[[3.8,5.3],[5.8,7.3],[7.8,9.3],[9.8,11.3]];
+const END=13.9;
+function render(t){
+  const s1=document.getElementById('s1'); s1.style.opacity=1-clamp((t-2.5)/0.5);
+  const r=ease(t/1.4); const sun=document.getElementById('sun1'); sun.style.top=(1560-r*420)+'px';
+  document.getElementById('g1').style.background=`radial-gradient(60% 34% at 50% 68%,rgba(255,148,102,${.38*r}),transparent 70%)`;
+  document.getElementById('t1tag').style.opacity=ease((t-0.1)/0.4);
+  document.querySelectorAll('#t1 .word').forEach((w,i)=>{const k=ease((t-0.15-i*0.15)/0.45);w.style.opacity=k;w.style.transform=`translateY(${(1-k)*60}px)`});
+  const s2=document.getElementById('s2'); s2.style.opacity=clamp((t-2.7)/0.5)*(1-clamp((t-END)/0.5));
+  const head=document.getElementById('head'); head.setAttribute('opacity',0);
+  seg.forEach(([a,b],i)=>{const el=document.getElementById('rt'+i); el.setAttribute('d',segD[i]); const k=io((t-a)/(b-a)); const L=segLen[i]*k;
+    el.setAttribute('stroke-dasharray',`${L} ${segLen[i]+10}`); el.setAttribute('opacity',k>0?1:0);
+    if(k>0&&k<1){const pt=el.getPointAtLength(L);head.setAttribute('cx',pt.x);head.setAttribute('cy',pt.y);head.setAttribute('opacity',1)}});
+  stops.forEach((s,i)=>{const k=ease((t-appear[i])/0.45);const p=document.getElementById('p'+i);p.setAttribute('opacity',k);
+    const pulse=(t-appear[i])>0?(1+0.5*Math.sin((t-appear[i])*5)):1;document.getElementById('pr'+i).setAttribute('r',22+10*pulse*k);
+    const row=document.getElementById('r'+i);const kr=ease((t-appear[i]-0.1)/0.5);const active=(i===4?t>=appear[4]:(t>=appear[i]&&t<appear[i+1]));
+    row.style.opacity=kr*(active?1:0.45);row.style.transform=`translateX(${(1-kr)*80}px)`});
+  const hb=ease((t-12.0)/0.5);document.getElementById('h2a').style.opacity=1-hb;document.getElementById('h2b').style.opacity=hb;document.getElementById('h2b').style.transform=`translateY(${(1-hb)*30}px)`;
+  const s3=document.getElementById('s3'); const k3=clamp((t-END)/0.5); s3.style.opacity=k3;
+  const m=ease((t-END-0.2)/1.2); const manta=document.getElementById('manta'); manta.style.transform=`translate(${(1-m)*-500}px,${(1-m)*120}px)`; manta.style.opacity=m;
+  const tt=ease((t-END-0.6)/0.7); document.getElementById('t3').style.opacity=tt; document.getElementById('t3').style.transform=`translateY(${(1-tt)*40}px)`;
+  document.getElementById('t3b').style.opacity=ease((t-END-1.2)/0.6);
+}
+window.render=render; render(0);
+</script></body></html>

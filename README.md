@@ -5,6 +5,7 @@ Visuels publics des posts Flymanta (Instagram, LinkedIn). Ce dépôt sert d'héb
 - `semaines/AAAA-MM-JJ/` : visuels de la semaine (date du lundi).
 - `profil/` : photo de profil Instagram, logo et bannière LinkedIn.
 - `templates/` : modèles HTML aux couleurs Flymanta et script de rendu (`node templates/render.mjs <html> <sortie>`).
+- `templates/carte-code/carte-code.html` : carte de code LinkedIn « Sous le capot » (1080 × 1350) : titre de l'épisode, extrait de 15 lignes maximum avec mots en orange (`<o>`) et commentaires (`<c>`), flymanta.com en bas. Exemple : `semaines/2026-12-14/linkedin.html`.
 
 Charte : fond #071A21, crème #F3EEE4, orange #FF9466, vagues #0F3A47 / #0B2C36. Titres Space Grotesk 600, texte Inter. Format Instagram 1080 × 1350.
 
