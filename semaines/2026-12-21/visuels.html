@@ -1,0 +1,142 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;font-weight:400;src:url(../../templates/fonts/space-grotesk-latin-400-normal.woff2)}
+@font-face{font-family:SG;font-weight:600;src:url(../../templates/fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(../../templates/fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(../../templates/fonts/inter-latin-500-normal.woff2)}
+body{margin:0;background:#333;display:flex;flex-wrap:wrap;gap:20px;padding:20px}
+.s{position:relative;width:540px;height:675px;overflow:hidden;background:#071A21;color:#F3EEE4;font-family:In,sans-serif;box-sizing:border-box}
+.s.cream{background:#F3EEE4;color:#071A21}
+.glow{position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 88%,rgba(255,148,102,.35),transparent 70%)}
+.sun{position:absolute;border-radius:50%;background:#FF9466}
+.waves{position:absolute;left:0;bottom:0}
+.mark{position:absolute;width:120px}
+h1{font-family:SG;font-weight:600;letter-spacing:-.02em;margin:0}
+.pad{position:absolute;left:44px;right:44px}
+.url{position:absolute;left:44px;bottom:30px;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#B9C6C8}
+.cream .url{color:#4B5B60}
+.tag{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466;font-weight:500}
+.cream .tag{color:#E0703F}
+.p{font-size:20px;line-height:1.5;color:#C9D3D4}
+.cream .p{color:#33474D}
+.dots{position:absolute;right:44px;bottom:30px;display:flex;gap:6px}
+.dots i{width:7px;height:7px;border-radius:50%;background:currentColor;opacity:.3}
+.dots i.on{opacity:1;background:#FF9466}
+/* bulles de dialogue */
+.when{display:inline-block;padding:7px 14px;border-radius:999px;background:#071A21;color:#F3EEE4;font-size:14px;letter-spacing:.12em;text-transform:uppercase;font-weight:500}
+.s:not(.cream) .when{background:#F3EEE4;color:#071A21}
+.bub{position:relative;width:fit-content;max-width:380px;padding:20px 24px;border-radius:28px;font-family:SG;font-weight:600;font-size:30px;line-height:1.15;letter-spacing:-.01em}
+.bub.l{background:#FFFFFF;color:#071A21;border-bottom-left-radius:6px;box-shadow:0 10px 30px rgba(7,26,33,.10)}
+.s:not(.cream) .bub.l{background:#123F4C;color:#F3EEE4;box-shadow:none}
+.bub.r{margin-left:auto;background:#FF9466;color:#071A21;border-bottom-right-radius:6px}
+.who{font-family:In;font-weight:500;font-size:13px;letter-spacing:.14em;text-transform:uppercase;margin:0 0 8px 6px;color:#7F9396}
+.who.r{text-align:right;margin:0 6px 8px 0}
+.mid{font-size:15px;color:#7F9396;text-align:center;margin:18px 0;font-style:italic}
+/* ce ou ça */
+.duel{display:flex;align-items:center;gap:14px;padding:15px 0;border-bottom:1px solid rgba(243,238,228,.14)}
+.duel b{font-family:SG;font-weight:600;font-size:18px;color:#FF9466;min-width:22px}
+.duel .o{flex:1;display:flex;align-items:center;gap:10px;font-family:SG;font-weight:600;font-size:20px;white-space:nowrap}
+.duel .o i{font-style:normal;font-family:In;font-weight:500;font-size:13px;width:26px;height:26px;border-radius:50%;display:inline-flex;align-items:center;justify-content:center;background:#FF9466;color:#071A21;flex:none}
+.duel .o.b i{background:#F3EEE4}
+.duel .ou{font-size:14px;color:#7F9396;letter-spacing:.1em;text-transform:uppercase}
+/* idées 2027 */
+.big{font-family:SG;font-weight:600;font-size:96px;line-height:1;color:#FF9466;letter-spacing:-.03em}
+.meta{display:flex;gap:10px;margin-top:16px;flex-wrap:wrap}
+.meta span{padding:7px 14px;border-radius:999px;font-size:15px;font-weight:500;background:rgba(243,238,228,.08);border:1px solid rgba(243,238,228,.2)}
+.cream .meta span{background:rgba(7,26,33,.05);border-color:rgba(7,26,33,.15)}
+.li{display:flex;gap:12px;font-size:18px;line-height:1.4;padding:8px 0}
+.li:before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#FF9466;margin-top:8px}
+.why{margin-top:18px;padding:14px 18px;border-left:4px solid #FF9466;font-size:17px;line-height:1.45;background:rgba(243,238,228,.06);color:#E3E8E8}
+.cream .why{background:rgba(7,26,33,.05);color:#071A21}
+</style></head><body>
+
+<!-- ===== Lundi 21 : les phrases qu'on entend sur la route (humour, bulles) ===== -->
+<div class="s" id="a1"><div class="glow"></div><div class="sun" style="left:300px;top:480px;width:150px;height:150px"></div><svg class="waves" width="540" height="130" viewBox="0 0 540 130" preserveAspectRatio="none"><path d="M0 40 C120 24 260 26 360 40 C440 52 500 50 540 42 L540 130 L0 130Z" fill="#0F3A47"/><path d="M0 80 C130 70 260 72 360 82 C440 90 500 86 540 82 L540 130 L0 130Z" fill="#0B2C36"/></svg>
+<div class="pad" style="top:64px"><div class="tag">Route des vacances</div>
+<h1 style="font-size:54px;line-height:1.04;margin-top:18px">Les phrases qu'on entend <span style="color:#FF9466">dans la voiture</span></h1>
+<div class="bub l" style="margin-top:30px;font-size:24px;max-width:260px">« C'est encore loin&nbsp;? »</div>
+<p class="p" style="margin-top:22px">Celle-là, tout le monde la connaît. Les autres, faites défiler&nbsp;→</p></div>
+<div class="dots" style="color:#F3EEE4"><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s cream" id="a2"><div class="pad" style="top:64px"><span class="when">Kilomètre 40</span>
+<div style="margin-top:34px"><div class="who">Siège passager</div><div class="bub l">« Tu as bien fermé la porte&nbsp;? »</div></div>
+<div style="margin-top:26px"><div class="who r">Au volant</div><div class="bub r">« Oui. »</div></div>
+<div class="mid">(un long silence)</div>
+<div><div class="bub r" style="max-width:300px">« Je crois. »</div></div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#071A21"><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="a3"><div class="pad" style="top:64px"><span class="when">Aire d'autoroute</span>
+<div style="margin-top:34px"><div class="who r">Les parents</div><div class="bub r">« Quelqu'un veut aller aux toilettes&nbsp;? »</div></div>
+<div style="margin-top:26px"><div class="who">À l'arrière</div><div class="bub l">« Non&nbsp;! »</div></div>
+<div class="mid">(12 kilomètres plus loin)</div>
+<div><div class="who">À l'arrière</div><div class="bub l">« Il faut s'arrêter. Vite. »</div></div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#F3EEE4"><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+
+<div class="s cream" id="a4"><div class="pad" style="top:64px"><span class="when">Sortie 14</span>
+<div style="margin-top:34px"><div class="who r">Au volant</div><div class="bub r">« Fais-moi confiance, je connais un raccourci. »</div></div>
+<div class="mid">(45 minutes plus tard)</div>
+<div><div class="who r">Au volant</div><div class="bub r">« Bon. On remet le GPS. »</div></div>
+<div style="margin-top:26px"><div class="who">Tout le monde</div><div class="bub l" style="max-width:200px">« … »</div></div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#071A21"><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+
+<div class="s" id="a5"><div class="glow"></div><div class="sun" style="left:175px;top:480px;width:190px;height:190px"></div><svg class="waves" width="540" height="130" viewBox="0 0 540 130" preserveAspectRatio="none"><path d="M0 40 C120 24 260 26 360 40 C440 52 500 50 540 42 L540 130 L0 130Z" fill="#0F3A47"/><path d="M0 80 C130 70 260 72 360 82 C440 90 500 86 540 82 L540 130 L0 130Z" fill="#0B2C36"/></svg>
+<div class="pad" style="top:64px"><span class="when">Enfin arrivés</span>
+<div style="margin-top:34px"><div class="who">Toute la famille</div><div class="bub l" style="font-size:34px">« Et demain, on fait quoi&nbsp;? »</div></div>
+<p class="p" style="margin-top:30px">Celle-là, on y répond pour vous&nbsp;: votre itinéraire jour par jour sur <span style="color:#F3EEE4;font-weight:500">flymanta.com</span></p></div>
+<div class="dots" style="color:#F3EEE4"><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
+
+<!-- ===== Mercredi 23 : ce ou ça, vos vacances 2027 ===== -->
+<div class="s" id="q1"><div class="glow"></div>
+<div class="pad" style="top:56px"><div class="tag">Vos vacances 2027</div>
+<h1 style="font-size:54px;line-height:1.02;margin-top:14px">Ce <span style="color:#FF9466">ou</span> ça&nbsp;?</h1>
+<div style="margin-top:26px"><div class="duel"><b>1</b><div class="o"><i>A</i>En France</div><span class="ou">ou</span><div class="o b" style="justify-content:flex-end">À l'étranger<i>B</i></div></div><div class="duel"><b>2</b><div class="o"><i>A</i>Au printemps</div><span class="ou">ou</span><div class="o b" style="justify-content:flex-end">En été<i>B</i></div></div><div class="duel"><b>3</b><div class="o"><i>A</i>En voiture</div><span class="ou">ou</span><div class="o b" style="justify-content:flex-end">En train<i>B</i></div></div><div class="duel"><b>4</b><div class="o"><i>A</i>Une base</div><span class="ou">ou</span><div class="o b" style="justify-content:flex-end">Plusieurs étapes<i>B</i></div></div><div class="duel"><b>5</b><div class="o"><i>A</i>Ville</div><span class="ou">ou</span><div class="o b" style="justify-content:flex-end">Nature<i>B</i></div></div></div>
+<p class="p" style="margin-top:22px;font-size:19px">Répondez en commentaire avec vos 5 lettres.<br><span style="color:#F3EEE4">Exemple : 1A&nbsp;2B&nbsp;3A&nbsp;4B&nbsp;5B</span></p></div>
+<div class="url">flymanta.com</div></div>
+
+<!-- ===== Vendredi 25 : 5 roadtrips faciles pour 2027 ===== -->
+<div class="s" id="r1"><div class="glow"></div><div class="sun" style="left:300px;top:470px;width:170px;height:170px"></div><svg class="waves" width="540" height="130" viewBox="0 0 540 130" preserveAspectRatio="none"><path d="M0 40 C120 24 260 26 360 40 C440 52 500 50 540 42 L540 130 L0 130Z" fill="#0F3A47"/><path d="M0 80 C130 70 260 72 360 82 C440 90 500 86 540 82 L540 130 L0 130Z" fill="#0B2C36"/></svg>
+<div class="pad" style="top:64px"><div class="tag">Idées pour 2027 · en famille</div>
+<h1 style="font-size:54px;line-height:1.04;margin-top:18px"><span style="color:#FF9466">5&nbsp;roadtrips</span> faciles pour un premier voyage en famille</h1>
+<p class="p" style="margin-top:22px">Trajets courts, peu de changements d'hôtel. Faites défiler&nbsp;→</p></div>
+<div class="dots" style="color:#F3EEE4"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s cream" id="r2"><div class="pad" style="top:64px"><div class="big">01</div>
+<h1 style="font-size:46px;line-height:1.05;margin-top:16px">L'Alsace</h1>
+<div class="meta"><span>5 jours</span><span>De mai à septembre</span></div>
+<div style="margin-top:14px"><div class="li">Strasbourg à pied et en tram</div><div class="li">La route des vins, de village en village</div><div class="li">Colmar pour finir</div></div>
+<div class="why">Facile parce que&nbsp;: les trajets dépassent rarement une heure.</div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#071A21"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="r3"><div class="pad" style="top:64px"><div class="big">02</div>
+<h1 style="font-size:46px;line-height:1.05;margin-top:16px">La Normandie</h1>
+<div class="meta"><span>5 jours</span><span>D'avril à octobre</span></div>
+<div style="margin-top:14px"><div class="li">Les falaises d'Étretat et Honfleur</div><div class="li">Les plages du Débarquement</div><div class="li">Le Mont-Saint-Michel</div></div>
+<div class="why">Facile parce que&nbsp;: Honfleur est à environ 2&nbsp;h de Paris, et tout suit la côte.</div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#F3EEE4"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s cream" id="r4"><div class="pad" style="top:64px"><div class="big">03</div>
+<h1 style="font-size:46px;line-height:1.05;margin-top:16px">Le Pays basque</h1>
+<div class="meta"><span>5 jours</span><span>De juin à septembre</span></div>
+<div style="margin-top:14px"><div class="li">La baie abritée de Saint-Jean-de-Luz</div><div class="li">Le petit train de la Rhune</div><div class="li">Espelette et les villages aux volets rouges</div></div>
+<div class="why">Facile parce que&nbsp;: plage le matin, montagne l'après-midi, sur quelques dizaines de kilomètres.</div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#071A21"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="r5"><div class="pad" style="top:64px"><div class="big">04</div>
+<h1 style="font-size:46px;line-height:1.05;margin-top:16px">La Dordogne</h1>
+<div class="meta"><span>7 jours</span><span>De mai à septembre</span></div>
+<div style="margin-top:14px"><div class="li">Du canoë sur une rivière calme</div><div class="li">Les châteaux et les villages dans la falaise</div><div class="li">Lascaux IV, à Montignac</div></div>
+<div class="why">Facile parce que&nbsp;: un seul hébergement autour de Sarlat, à moins de 30&nbsp;minutes de presque tout.</div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#F3EEE4"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+
+<div class="s cream" id="r6"><div class="pad" style="top:64px"><div class="big">05</div>
+<h1 style="font-size:46px;line-height:1.05;margin-top:16px">La Toscane</h1>
+<div class="meta"><span>7 jours</span><span>D'avril à juin, ou en septembre</span></div>
+<div style="margin-top:14px"><div class="li">Florence, sans voiture</div><div class="li">Sienne, San Gimignano et le Val d'Orcia</div><div class="li">Des nuits à la ferme, souvent avec piscine</div></div>
+<div class="why">Facile parce que&nbsp;: des villes d'art à taille humaine, et la voiture seulement pour la campagne.</div></div>
+<div class="url">flymanta.com</div><div class="dots" style="color:#071A21"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+
+<div class="s" id="r7"><div class="glow"></div><div class="sun" style="left:175px;top:470px;width:190px;height:190px"></div><svg class="waves" width="540" height="130" viewBox="0 0 540 130" preserveAspectRatio="none"><path d="M0 40 C120 24 260 26 360 40 C440 52 500 50 540 42 L540 130 L0 130Z" fill="#0F3A47"/><path d="M0 80 C130 70 260 72 360 82 C440 90 500 86 540 82 L540 130 L0 130Z" fill="#0B2C36"/></svg>
+<img class="mark" src="../../templates/logo-mark-white.png" style="left:205px;top:420px;width:130px">
+<div class="pad" style="top:64px;text-align:center"><div class="tag">Votre préféré&nbsp;?</div>
+<h1 style="font-size:40px;line-height:1.12;margin-top:18px">Les 5 itinéraires complets, <span style="color:#FF9466">jour par jour</span>, sont sur flymanta.com</h1>
+<p class="p" style="margin-top:20px">Et pour votre destination à vous, créez le vôtre en quelques minutes.</p></div></div>
+</body></html>
