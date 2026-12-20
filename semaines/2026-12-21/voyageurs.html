@@ -1,0 +1,100 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Gabarit « Les types de voyageurs » : cartes de personnages (540 × 675 rendu en ×2). Rendu : node templates/render.mjs <html> <dossier> -->
+<style>
+@font-face{font-family:SG;font-weight:600;src:url(../../templates/fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(../../templates/fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(../../templates/fonts/inter-latin-500-normal.woff2)}
+body{margin:0;background:#333;display:flex;flex-wrap:wrap;gap:20px;padding:20px}
+.s{position:relative;width:540px;height:675px;overflow:hidden;font-family:In,sans-serif;box-sizing:border-box;color:#071A21}
+h1{font-family:SG;font-weight:600;letter-spacing:-.02em;margin:0}
+.card{position:absolute;left:34px;right:34px;top:34px;bottom:34px;border-radius:30px;background:#F3EEE4;overflow:hidden}
+.top{position:relative;height:250px;display:flex;align-items:center;justify-content:center}
+.emo{font-size:130px;line-height:1;filter:drop-shadow(0 10px 18px rgba(7,26,33,.25))}
+.no{position:absolute;left:22px;top:20px;font-family:SG;font-weight:600;font-size:16px;letter-spacing:.16em;padding:7px 13px;border-radius:999px;background:rgba(7,26,33,.85);color:#F3EEE4}
+.lv{position:absolute;right:22px;top:20px;font-size:13px;letter-spacing:.1em;text-transform:uppercase;font-weight:500;padding:7px 12px;border-radius:999px;background:rgba(243,238,228,.9)}
+.body{padding:22px 28px 0}
+.name{font-size:40px;line-height:1.04}
+.tr{display:flex;gap:10px;font-size:19px;line-height:1.4;margin-top:12px;color:#33474D}
+.tr:before{content:"";flex:none;width:8px;height:8px;border-radius:50%;background:#FF9466;margin-top:9px}
+.quote{position:absolute;left:28px;right:28px;bottom:24px;padding:14px 18px;border-radius:18px 18px 18px 4px;background:#071A21;color:#F3EEE4;font-family:SG;font-weight:600;font-size:19px;line-height:1.25}
+.dots{position:absolute;left:0;right:0;bottom:12px;display:flex;justify-content:center;gap:6px}
+.dots i{width:6px;height:6px;border-radius:50%;background:#F3EEE4;opacity:.45}.dots i.on{opacity:1}
+.url{position:absolute;left:0;right:0;bottom:44px;text-align:center;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:#B9C6C8}
+</style></head><body>
+
+<div class="s" id="v1" style="background:#071A21;color:#F3EEE4">
+<div style="position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 92%,rgba(255,148,102,.4),transparent 70%)"></div>
+<div style="position:absolute;left:44px;right:44px;top:60px">
+<div style="font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466;font-weight:500">Test très sérieux</div>
+<h1 style="font-size:58px;line-height:1.02;margin-top:16px">Les 6 types de <span style="color:#FF9466">voyageurs</span></h1>
+<p style="font-size:20px;line-height:1.5;color:#C9D3D4;margin-top:18px">Vous êtes lequel&nbsp;? Et surtout&nbsp;: avec lequel vous partez&nbsp;?</p></div>
+<div style="position:absolute;left:0;right:0;top:400px;display:flex;justify-content:center;gap:14px;font-size:56px">
+<span style="transform:rotate(-8deg)">📋</span><span style="transform:translateY(-14px)">🎒</span><span style="transform:rotate(6deg)">📸</span><span style="transform:translateY(-8px)">🥐</span><span style="transform:rotate(-5deg)">🧳</span><span>🗺️</span></div>
+<div class="url" style="bottom:52px">Faites défiler →</div>
+<div class="dots"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="v2" style="background:#FF9466"><div class="card">
+<div class="top" style="background:#0F3A47"><div class="no">N°1</div><div class="lv">Rareté : fréquent</div><div class="emo">📋</div></div>
+<div class="body"><h1 class="name">L'organisateur</h1>
+<div class="tr">Un tableur à 9 onglets, avec code couleur</div>
+<div class="tr">Connaît l'heure exacte du coucher de soleil</div>
+<div class="tr">A imprimé les réservations, «&nbsp;au cas où&nbsp;»</div></div>
+<div class="quote">« J'ai prévu une marge de 12&nbsp;minutes. »</div></div>
+<div class="dots"><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="v3" style="background:#0F3A47"><div class="card">
+<div class="top" style="background:#FF9466"><div class="no">N°2</div><div class="lv">Rareté : en voie d'extinction</div><div class="emo">🎒</div></div>
+<div class="body"><h1 class="name">Le «&nbsp;on verra sur place&nbsp;»</h1>
+<div class="tr">Part sans réservation, retrouve toujours un lit</div>
+<div class="tr">Sauf le 15&nbsp;août</div>
+<div class="tr">Appelle ça «&nbsp;une aventure&nbsp;»</div></div>
+<div class="quote">« Il reste forcément une chambre quelque part. »</div></div>
+<div class="dots"><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="v4" style="background:#FF9466"><div class="card">
+<div class="top" style="background:#123F4C"><div class="no">N°3</div><div class="lv">Rareté : très fréquent</div><div class="emo">📸</div></div>
+<div class="body"><h1 class="name">Le photographe</h1>
+<div class="tr">412 photos du même coucher de soleil</div>
+<div class="tr">Refait l'entrée dans la ville «&nbsp;pour la vidéo&nbsp;»</div>
+<div class="tr">Le petit-déjeuner refroidit pendant la séance</div></div>
+<div class="quote">« Attends, bouge pas. Encore une. »</div></div>
+<div class="dots"><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="v5" style="background:#0F3A47"><div class="card">
+<div class="top" style="background:#F7C9A9"><div class="no">N°4</div><div class="lv">Rareté : fréquent</div><div class="emo">🥐</div></div>
+<div class="body"><h1 class="name">Le gourmand</h1>
+<div class="tr">Choisit la destination pour un plat</div>
+<div class="tr">Connaît les horaires de la boulangerie avant ceux du musée</div>
+<div class="tr">Planifie le dîner pendant le déjeuner</div></div>
+<div class="quote">« On mange où, ce midi&nbsp;? » (il est 9&nbsp;h)</div></div>
+<div class="dots"><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i><i></i></div></div>
+
+<div class="s" id="v6" style="background:#FF9466"><div class="card">
+<div class="top" style="background:#0B2C36"><div class="no">N°5</div><div class="lv">Rareté : un par groupe</div><div class="emo">🧳</div></div>
+<div class="body"><h1 class="name">Celui qui part léger</h1>
+<div class="tr">«&nbsp;Juste un petit sac&nbsp;» pour un week-end</div>
+<div class="tr">Trois paires de chaussures, quatre «&nbsp;au cas où&nbsp;»</div>
+<div class="tr">S'assoit sur la valise pour la fermer</div></div>
+<div class="quote">« Je prends ça, on sait jamais. »</div></div>
+<div class="dots"><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i><i></i></div></div>
+
+<div class="s" id="v7" style="background:#0F3A47"><div class="card">
+<div class="top" style="background:#FF9466"><div class="no">N°6</div><div class="lv">Rareté : indispensable</div><div class="emo">🗺️</div></div>
+<div class="body"><h1 class="name">Le copilote</h1>
+<div class="tr">Gère le GPS, la musique et les en-cas</div>
+<div class="tr">Voit le panneau intéressant 3 secondes trop tard</div>
+<div class="tr">Responsable officiel de l'ambiance</div></div>
+<div class="quote">« À droite. Non, l'autre droite. »</div></div>
+<div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i><i></i></div></div>
+
+<div class="s" id="v8" style="background:#071A21;color:#F3EEE4">
+<div style="position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 92%,rgba(255,148,102,.4),transparent 70%)"></div>
+<div style="position:absolute;left:44px;right:44px;top:70px;text-align:center">
+<div style="font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466;font-weight:500">Alors&nbsp;?</div>
+<h1 style="font-size:46px;line-height:1.08;margin-top:16px">Dites votre numéro en commentaire</h1>
+<p style="font-size:20px;line-height:1.5;color:#C9D3D4;margin-top:18px">Et envoyez ce post à la personne avec qui vous partez. Elle saura.</p>
+<div style="margin-top:34px;padding:18px 20px;border-radius:20px;background:rgba(243,238,228,.07);border:1px solid rgba(243,238,228,.16);font-size:17px;line-height:1.5;color:#E3E8E8">Pas d'organisateur dans le groupe&nbsp;? Flymanta prépare l'itinéraire jour par jour à sa place.</div></div>
+<img src="../../templates/logo-mark-white.png" style="position:absolute;width:120px;left:210px;bottom:86px">
+<div class="url" style="bottom:52px;color:#F3EEE4">flymanta.com</div>
+<div class="dots"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="on"></i></div></div>
+</body></html>

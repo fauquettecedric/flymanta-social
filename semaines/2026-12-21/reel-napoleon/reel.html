@@ -1,0 +1,103 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;font-weight:600;src:url(../../../templates/fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(../../../templates/fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(../../../templates/fonts/inter-latin-500-normal.woff2)}
+html,body{margin:0;background:#071A21}
+#v{position:relative;width:1080px;height:1920px;overflow:hidden;background:#071A21;color:#F3EEE4;font-family:In,sans-serif}
+.layer{position:absolute;inset:0}
+.sun{position:absolute;border-radius:50%;background:#FF9466}
+h1{font-family:SG;font-weight:600;letter-spacing:-.02em;margin:0}
+.tag{font-size:30px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466;font-weight:500}
+.word{display:inline-block}
+.cap{position:absolute;left:70px;right:70px;top:330px;height:170px;border-radius:30px;background:#F3EEE4;color:#071A21;padding:26px 38px;box-sizing:border-box}
+.cap b{display:block;font-family:SG;font-weight:600;font-size:54px;line-height:1.05}
+.cap span{display:block;font-size:31px;color:#33474D;margin-top:8px}
+.cap i{position:absolute;right:34px;top:28px;font-style:normal;font-family:SG;font-weight:600;font-size:30px;color:#E0703F}
+</style></head><body><div id="v">
+
+<div class="layer" id="s1">
+  <div class="layer" id="g1"></div>
+  <div class="sun" id="sun1" style="left:340px;width:400px;height:400px"></div>
+  <svg style="position:absolute;left:0;bottom:0" width="1080" height="560" viewBox="0 0 1080 560" preserveAspectRatio="none"><path d="M0 150 C220 110 430 116 620 140 C800 164 940 160 1080 140 L1080 560 L0 560Z" fill="#0F3A47"/><path d="M0 270 C260 244 520 250 720 270 C880 286 1000 280 1080 272 L1080 560 L0 560Z" fill="#0B2C36"/></svg>
+  <div style="position:absolute;left:90px;right:90px;top:330px">
+    <div class="tag" id="t1tag">Lonely Planet · Best in Travel 2027</div>
+    <h1 id="t1" style="font-size:96px;line-height:1.05;margin-top:30px"><span class="word">Un</span> <span class="word">des</span> <span class="word">roadtrips</span> <span class="word">de</span> <span class="word">l'année</span><br><span class="word" style="color:#FF9466">est</span> <span class="word" style="color:#FF9466">en</span> <span class="word" style="color:#FF9466">France.</span></h1>
+  </div>
+</div>
+
+<div class="layer" id="s2" style="opacity:0">
+  <div style="position:absolute;left:70px;right:70px;top:240px"><div class="tag">La Route Napoléon · 300 km</div></div>
+  <div class="cap" id="cap"><i id="capn">1/8</i><b id="capt">Golfe-Juan</b><span id="caps"></span></div>
+  <svg id="map" style="position:absolute;left:0;top:520px" width="1080" height="1400" viewBox="0 520 1080 1400">
+    <rect x="0" y="520" width="1080" height="1400" fill="#123F4C"/>
+    <path id="sea" fill="#0B2C36"/><path id="coast" fill="none" stroke="#2A6271" stroke-width="5"/>
+    <g id="mts"></g>
+    <path id="rt" fill="none" stroke="#FF9466" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/>
+    <g id="pins"></g><circle id="head" r="15" fill="#F3EEE4" opacity="0"/>
+  </svg>
+</div>
+
+<div class="layer" id="s3" style="opacity:0">
+  <div class="layer" style="background:radial-gradient(60% 34% at 50% 62%,rgba(255,148,102,.38),transparent 70%)"></div>
+  <div class="sun" id="sun3" style="left:340px;top:980px;width:400px;height:400px"></div>
+  <svg style="position:absolute;left:0;bottom:0" width="1080" height="560" viewBox="0 0 1080 560" preserveAspectRatio="none"><path d="M0 150 C220 110 430 116 620 140 C800 164 940 160 1080 140 L1080 560 L0 560Z" fill="#0F3A47"/><path d="M0 270 C260 244 520 250 720 270 C880 286 1000 280 1080 272 L1080 560 L0 560Z" fill="#0B2C36"/></svg>
+  <img id="manta" src="../../../templates/logo-mark-white.png" style="position:absolute;width:420px;left:310px;top:830px">
+  <div style="position:absolute;left:90px;right:90px;top:330px;text-align:center">
+    <h1 id="t3" style="font-size:84px;line-height:1.08">De la mer<br>aux Alpes,<br><span style="color:#FF9466">à votre rythme.</span></h1>
+    <div id="t3b" style="margin-top:40px;font-size:40px;color:#B9C6C8">Votre itinéraire sur <span style="color:#F3EEE4;font-weight:500">flymanta.com</span></div>
+  </div>
+</div>
+</div>
+<script>
+const $=id=>document.getElementById(id);
+const X=l=>80+(l-5.0)*372, Y=a=>560+(45.25-a)*520;
+function smooth(pts){let d=`M${pts[0][0]} ${pts[0][1]}`;for(let i=0;i<pts.length-1;i++){const p0=pts[i-1]||pts[i],p1=pts[i],p2=pts[i+1],p3=pts[i+2]||p2;d+=` C${p1[0]+(p2[0]-p0[0])/6} ${p1[1]+(p2[1]-p0[1])/6} ${p2[0]-(p3[0]-p1[0])/6} ${p2[1]-(p3[1]-p1[1])/6} ${p2[0]} ${p2[1]}`}return d}
+const P=pts=>pts.map(([l,a])=>[X(l),Y(a)]);
+// côte méditerranéenne approximative (Marseille → Menton)
+const coast=P([[4.9,43.38],[5.37,43.30],[5.6,43.18],[5.93,43.11],[6.2,43.12],[6.4,43.15],[6.64,43.27],[6.74,43.43],[6.93,43.50],[7.01,43.55],[7.08,43.567],[7.12,43.58],[7.26,43.70],[7.50,43.77],[7.8,43.80]]);
+$('coast').setAttribute('d',smooth(coast)); $('sea').setAttribute('d',smooth(coast)+' L1100 2000 L-20 2000 Z');
+let m='';[[6.35,44.92,95],[6.15,44.80,70],[6.62,44.72,85],[6.9,44.48,70],[7.1,44.28,60],[6.7,45.1,75],[5.55,44.95,45],[5.45,44.55,40],[7.3,44.75,65]].forEach(([l,a,h])=>{const x=X(l),y=Y(a);m+=`<path d="M${x-h} ${y+h*.6} L${x} ${y-h*.6} L${x+h} ${y+h*.6}Z" fill="#0F3A47"/><path d="M${x-h*.28} ${y-h*.17} L${x} ${y-h*.6} L${x+h*.28} ${y-h*.17}Z" fill="#E8EEF0" opacity=".8"/>`});$('mts').innerHTML=m;
+const stops=[
+ {n:'Golfe-Juan',s:'1er mars 1815 : Napoléon débarque ici',lon:7.077,lat:43.567,ax:'end',dx:-28,dy:12},
+ {n:'Grasse',s:'Les collines du parfum',lon:6.923,lat:43.658,ax:'end',dx:-30,dy:-14},
+ {n:'Castellane',s:'Aux portes des gorges du Verdon',lon:6.513,lat:43.847,ax:'end',dx:-30,dy:12},
+ {n:'Digne-les-Bains',s:'La route grimpe vers les Alpes',lon:6.236,lat:44.092,ax:'start',dx:30,dy:16},
+ {n:'Sisteron',s:'Les troupes suivent la Durance',lon:5.943,lat:44.195,ax:'end',dx:-30,dy:12},
+ {n:'Gap',s:'Bienvenue dans les Hautes-Alpes',lon:6.079,lat:44.559,ax:'start',dx:30,dy:12},
+ {n:'Laffrey',s:'La prairie de la Rencontre',lon:5.765,lat:45.006,ax:'start',dx:30,dy:12},
+ {n:'Grenoble',s:'300 km plus tard',lon:5.724,lat:45.188,ax:'start',dx:30,dy:12}];
+const way=P([[7.077,43.567],[6.98,43.62],[6.923,43.658],[6.80,43.72],[6.65,43.80],[6.513,43.847],[6.40,43.97],[6.236,44.092],[6.08,44.16],[5.943,44.195],[5.98,44.36],[6.079,44.559],[5.95,44.75],[5.80,44.90],[5.765,45.006],[5.724,45.188]]);
+const D=smooth(way); $('rt').setAttribute('d',D); const L=$('rt').getTotalLength();
+const idx=[0,2,5,7,9,11,14,15]; // points de passage correspondant aux étapes
+const tmp=document.createElementNS('http://www.w3.org/2000/svg','path');$('map').appendChild(tmp);
+const stopLen=idx.map(i=>{tmp.setAttribute('d',smooth(way.slice(0,i+1).length>1?way.slice(0,i+1):[way[0],way[0]]));return i===0?0:tmp.getTotalLength()});tmp.remove();
+let pins='';stops.forEach((s,i)=>{const x=X(s.lon),y=Y(s.lat);pins+=`<g id="p${i}" opacity="0"><circle cx="${x}" cy="${y}" r="30" fill="#FF9466" opacity=".25" id="pr${i}"/><circle cx="${x}" cy="${y}" r="15" fill="#FF9466" stroke="#071A21" stroke-width="5"/><text x="${x+s.dx}" y="${y+s.dy}" text-anchor="${s.ax}" font-family="SG" font-weight="600" font-size="36" fill="#F3EEE4">${s.n}</text></g>`});$('pins').innerHTML=pins;
+$('map').insertAdjacentHTML('beforeend',`<text x="${X(6.05)}" y="${Y(43.0)}" font-family="In" font-size="26" fill="#5E8A95" letter-spacing="8">MER MÉDITERRANÉE</text>`);
+const E=x=>x<0?0:x>1?1:1-Math.pow(1-x,3), C=x=>x<0?0:x>1?1:x, IO=x=>{x=C(x);return x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2};
+const T0=3.2, STEP=1.45, END=T0+STEP*8+0.6; // ~15.4 s
+function render(t){
+  $('s1').style.opacity=1-C((t-2.6)/0.5);
+  const r=E(t/1.4); $('sun1').style.top=(1560-r*420)+'px';
+  $('g1').style.background=`radial-gradient(60% 34% at 50% 68%,rgba(255,148,102,${.38*r}),transparent 70%)`;
+  $('t1tag').style.opacity=E((t-0.1)/0.4);
+  document.querySelectorAll('#t1 .word').forEach((w,i)=>{const k=E((t-0.15-i*0.13)/0.45);w.style.opacity=k;w.style.transform=`translateY(${(1-k)*60}px)`});
+  $('s2').style.opacity=C((t-2.8)/0.4)*(1-C((t-END)/0.5));
+  // tracé : on avance d'étape en étape
+  const f=(t-T0)/STEP; const i0=Math.max(0,Math.min(7,Math.floor(f))); const fr=C(f-i0);
+  let len; if(f<0)len=0; else if(i0>=7)len=L; else len=stopLen[i0]+(stopLen[i0+1]-stopLen[i0])*IO((fr-0.35)/0.65);
+  $('rt').setAttribute('stroke-dasharray',`${len} ${L+20}`);
+  const pt=$('rt').getPointAtLength(Math.max(0.1,len)); $('head').setAttribute('cx',pt.x);$('head').setAttribute('cy',pt.y);$('head').setAttribute('opacity',(f>0&&f<7)?1:0);
+  stops.forEach((s,i)=>{const k=E((t-T0-i*STEP)/0.4);$('p'+i).setAttribute('opacity',k);const pul=1+0.5*Math.sin((t-T0-i*STEP)*5);$('pr'+i).setAttribute('r',22+10*pul*k)});
+  const ci=Math.max(0,Math.min(7,Math.floor((t-T0)/STEP))); const kc=E(((t-T0)-ci*STEP)/0.35);
+  $('capt').textContent=stops[ci].n; $('caps').textContent=stops[ci].s; $('capn').textContent=(ci+1)+'/8';
+  $('cap').style.transform=`translateY(${(1-kc)*-20}px)`; $('cap').style.opacity=t<T0?0:1;
+  // légère caméra qui suit
+  const zoom=1+0.08*C((t-T0)/(STEP*8)); $('map').style.transform=`scale(${zoom})`; $('map').style.transformOrigin=`${pt.x}px ${pt.y-520}px`;
+  const k3=C((t-END)/0.5); $('s3').style.opacity=k3;
+  const m=E((t-END-0.2)/1.2); $('manta').style.transform=`translate(${(1-m)*-500}px,${(1-m)*120}px)`; $('manta').style.opacity=m;
+  const tt=E((t-END-0.6)/0.7); $('t3').style.opacity=tt; $('t3').style.transform=`translateY(${(1-tt)*40}px)`;
+  $('t3b').style.opacity=E((t-END-1.2)/0.6);
+  $('v').style.opacity=1-C((t-(END+3.6))/0.5);
+}
+window.render=render; render(0);
+</script></body></html>

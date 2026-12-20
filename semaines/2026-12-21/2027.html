@@ -1,0 +1,110 @@
+<!doctype html><html><head><meta charset="utf-8">
+<!-- Gabarit « carte postale illustrée » : un paysage dessiné en SVG par type (aurore, ville, côte, montagne, fjord, désert, route, collines, village), 540 × 675 rendu en ×2.
+     Chaque .s[data-scene] reçoit son paysage au chargement. Rendu : node templates/render.mjs <html> <dossier> -->
+<style>
+@font-face{font-family:SG;font-weight:600;src:url(../../templates/fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:400;src:url(../../templates/fonts/inter-latin-400-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(../../templates/fonts/inter-latin-500-normal.woff2)}
+body{margin:0;background:#333;display:flex;flex-wrap:wrap;gap:20px;padding:20px}
+.s{position:relative;width:540px;height:675px;overflow:hidden;background:#F3EEE4;color:#071A21;font-family:In,sans-serif}
+h1{font-family:SG;font-weight:600;letter-spacing:-.02em;margin:0}
+.pic{position:absolute;left:22px;right:22px;top:22px;height:390px;border-radius:22px;overflow:hidden}
+.pic svg{position:absolute;inset:0}
+.month{position:absolute;left:26px;bottom:20px;font-family:SG;font-weight:600;font-size:64px;letter-spacing:-.03em;color:#F3EEE4;text-shadow:0 4px 24px rgba(7,26,33,.45)}
+.stamp{position:absolute;right:18px;top:18px;width:74px;height:86px;background:#F3EEE4;border-radius:4px;display:flex;flex-direction:column;align-items:center;justify-content:center;box-shadow:0 0 0 4px #F3EEE4,0 0 0 6px rgba(7,26,33,.25);transform:rotate(4deg)}
+.stamp b{font-family:SG;font-weight:600;font-size:20px;color:#E0703F}.stamp i{font-style:normal;font-size:9px;letter-spacing:.14em;text-transform:uppercase;color:#4B5B60;margin-top:3px;text-align:center}
+.txt{position:absolute;left:34px;right:34px;top:432px}
+.place{font-size:34px;line-height:1.05}
+.ctry{font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#E0703F;font-weight:500;margin-bottom:8px}
+.why{font-size:16.5px;line-height:1.42;color:#33474D;margin-top:10px}
+.badge{display:inline-block;margin-top:10px;padding:6px 12px;border-radius:999px;background:#071A21;color:#F3EEE4;font-size:13px;font-weight:500}
+.foot{position:absolute;left:34px;right:34px;bottom:14px;display:flex;justify-content:space-between;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:#4B5B60}
+</style></head><body>
+
+<div class="s" id="m00" style="background:#071A21;color:#F3EEE4"><div class="pic" data-scene="road" data-sky="#0B2C36,#FF9466" style="height:420px"></div>
+<div class="txt" style="top:462px"><div class="ctry" style="color:#FF9466">À enregistrer</div>
+<h1 style="font-size:46px;line-height:1.04">Où partir en 2027&nbsp;? <span style="color:#FF9466">12 mois, 12 idées</span></h1>
+<p style="font-size:17px;line-height:1.45;color:#C9D3D4;margin-top:12px">Dont 9 tirées des sélections 2027 de Lonely Planet et National Geographic. Faites défiler&nbsp;→</p></div></div>
+
+<div class="s" id="m01"><div class="pic" data-scene="aurora" data-sky="#071A21,#123F4C"><div class="month">Janvier</div><div class="stamp"><b>FI</b><i>Laponie</i></div></div>
+<div class="txt"><div class="ctry">Finlande</div><h1 class="place">La Laponie</h1><p class="why">Les aurores boréales, les nuits de neige et les chiens de traîneau. L'hiver comme on ne le voit qu'en carte postale.</p></div>
+<div class="foot"><span>flymanta.com</span><span>01 / 12</span></div></div>
+
+<div class="s" id="m02"><div class="pic" data-scene="city" data-sky="#123F4C,#F7C9A9"><div class="month">Février</div><div class="stamp"><b>FR</b><i>Caen</i></div></div>
+<div class="txt"><div class="ctry">Normandie</div><h1 class="place">Caen, pour les 1 000 ans</h1><p class="why">Guillaume le Conquérant est né en 1027. Du 20 au 27 février, le spectacle «&nbsp;Les Portes du Millenium&nbsp;» à l'Abbaye aux Dames.</p><span class="badge">National Geographic 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>02 / 12</span></div></div>
+
+<div class="s" id="m03"><div class="pic" data-scene="island" data-sky="#7FB3A8,#F3EEE4"><div class="month">Mars</div><div class="stamp"><b>PT</b><i>Madère</i></div></div>
+<div class="txt"><div class="ctry">Portugal</div><h1 class="place">Madère</h1><p class="why">L'île du printemps éternel : falaises vertes, piscines naturelles et randonnées le long des levadas, ces canaux d'irrigation.</p></div>
+<div class="foot"><span>flymanta.com</span><span>03 / 12</span></div></div>
+
+<div class="s" id="m04"><div class="pic" data-scene="village" data-sky="#F7C9A9,#F3EEE4"><div class="month">Avril</div><div class="stamp"><b>IT</b><i>Pouilles</i></div></div>
+<div class="txt"><div class="ctry">Italie</div><h1 class="place">Les Pouilles</h1><p class="why">Les trulli d'Alberobello, les villages blancs et les criques turquoise, avant la chaleur et la foule de l'été.</p></div>
+<div class="foot"><span>flymanta.com</span><span>04 / 12</span></div></div>
+
+<div class="s" id="m05"><div class="pic" data-scene="mountains" data-sky="#123F4C,#FFC9A3"><div class="month">Mai</div><div class="stamp"><b>IT</b><i>Vénétie</i></div></div>
+<div class="txt"><div class="ctry">Italie</div><h1 class="place">La Vénétie, au-delà de Venise</h1><p class="why">Les Dolomites, le lac de Garde, Vérone et Padoue : toute une région à explorer en roadtrip.</p><span class="badge">Lonely Planet 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>05 / 12</span></div></div>
+
+<div class="s" id="m06"><div class="pic" data-scene="road" data-sky="#FF9466,#FFE2C6"><div class="month">Juin</div><div class="stamp"><b>FR</b><i>Alpes</i></div></div>
+<div class="txt"><div class="ctry">France</div><h1 class="place">La Route Napoléon</h1><p class="why">300 km de roadtrip, de Golfe-Juan à Grenoble, par Grasse, Castellane, Sisteron et Gap. De la mer aux Alpes.</p><span class="badge">Lonely Planet 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>06 / 12</span></div></div>
+
+<div class="s" id="m07"><div class="pic" data-scene="fjord" data-sky="#7FB3A8,#F3EEE4"><div class="month">Juillet</div><div class="stamp"><b>NO</b><i>Vestland</i></div></div>
+<div class="txt"><div class="ctry">Norvège</div><h1 class="place">Les fjords du Vestland</h1><p class="why">Le sud-ouest de la Norvège, ses fjords et ses villages colorés, avec des jours qui n'en finissent pas.</p><span class="badge">National Geographic 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>07 / 12</span></div></div>
+
+<div class="s" id="m08"><div class="pic" data-scene="eclipse" data-sky="#071A21,#3B2A3A"><div class="month">Août</div><div class="stamp"><b>EG</b><i>Louxor</i></div></div>
+<div class="txt"><div class="ctry">Égypte</div><h1 class="place">Louxor, le 2 août</h1><p class="why">Une éclipse totale de soleil plonge la ville dans plus de six minutes de pénombre en plein jour.</p><span class="badge">National Geographic 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>08 / 12</span></div></div>
+
+<div class="s" id="m09"><div class="pic" data-scene="coast" data-sky="#FFC9A3,#F3EEE4"><div class="month">Septembre</div><div class="stamp"><b>HR</b><i>Šibenik</i></div></div>
+<div class="txt"><div class="ctry">Croatie</div><h1 class="place">Šibenik</h1><p class="why">L'Adriatique sans la foule, quand la mer est encore chaude et que l'été s'est calmé.</p><span class="badge">Lonely Planet 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>09 / 12</span></div></div>
+
+<div class="s" id="m10"><div class="pic" data-scene="hills" data-sky="#FF9466,#F7C9A9"><div class="month">Octobre</div><div class="stamp"><b>ES</b><i>León</i></div></div>
+<div class="txt"><div class="ctry">Espagne</div><h1 class="place">León</h1><p class="why">Une étape du chemin de Saint-Jacques, au nord de l'Espagne, pour une escapade d'automne.</p><span class="badge">Lonely Planet 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>10 / 12</span></div></div>
+
+<div class="s" id="m11"><div class="pic" data-scene="desert" data-sky="#FFB27F,#FFE2C6"><div class="month">Novembre</div><div class="stamp"><b>OM</b><i>Oman</i></div></div>
+<div class="txt"><div class="ctry">Moyen-Orient</div><h1 class="place">Oman</h1><p class="why">Le soleil quand la France passe à l'hiver : déserts, montagnes et côtes, à découvrir en roadtrip.</p><span class="badge">Lonely Planet 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>11 / 12</span></div></div>
+
+<div class="s" id="m12"><div class="pic" data-scene="medina" data-sky="#123F4C,#FF9466"><div class="month">Décembre</div><div class="stamp"><b>MA</b><i>Rabat</i></div></div>
+<div class="txt"><div class="ctry">Maroc</div><h1 class="place">Rabat</h1><p class="why">La capitale du Maroc, pour finir l'année au soleil, à moins de trois heures de vol de Paris.</p><span class="badge">Lonely Planet 2027</span></div>
+<div class="foot"><span>flymanta.com</span><span>12 / 12</span></div></div>
+
+<div class="s" id="m13" style="background:#071A21;color:#F3EEE4">
+<div style="position:absolute;inset:0;background:radial-gradient(60% 40% at 50% 92%,rgba(255,148,102,.4),transparent 70%)"></div>
+<div style="position:absolute;left:44px;right:44px;top:80px;text-align:center">
+<div style="font-size:13px;letter-spacing:.16em;text-transform:uppercase;color:#FF9466;font-weight:500">Et vous&nbsp;?</div>
+<h1 style="font-size:46px;line-height:1.08;margin-top:16px">Quel mois vous fait le plus rêver&nbsp;?</h1>
+<p style="font-size:20px;line-height:1.5;color:#C9D3D4;margin-top:18px">Dites-le en commentaire. Enregistrez ce post pour vos envies de 2027.</p>
+<p style="font-size:17px;line-height:1.5;color:#E3E8E8;margin-top:28px">Le jour où vous vous décidez, votre itinéraire jour par jour vous attend sur flymanta.com</p></div>
+<img src="../../templates/logo-mark-white.png" style="position:absolute;width:120px;left:210px;bottom:70px"></div>
+
+<script>
+// Paysages en SVG : couches de silhouettes aux couleurs de la charte
+const W=496,H=390;
+const wave=(y,a,ph,col)=>{let d=`M0 ${y}`;for(let x=0;x<=W;x+=8)d+=` L${x} ${(y+Math.sin(x/70+ph)*a+Math.sin(x/23+ph*2)*a*.3).toFixed(1)}`;return `<path d="${d} L${W} ${H} L0 ${H}Z" fill="${col}"/>`};
+const peaks=(base,hs,col,seed=1)=>{let d=`M0 ${base}`;const n=hs.length;hs.forEach((h,i)=>{const x=(i+.5)*W/n;d+=` L${x-W/n*.45} ${base-h*.35} L${x} ${base-h} L${x+W/n*.45} ${base-h*.3}`});return `<path d="${d} L${W} ${base} L${W} ${H} L0 ${H}Z" fill="${col}"/>`};
+const sun=(x,y,r,c='#FF9466',o=1)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${c}" opacity="${o}"/>`;
+const stars=n=>{let s='';for(let i=0;i<n;i++){const x=(i*97)%W,y=(i*53)%170;s+=`<circle cx="${x}" cy="${y+10}" r="${i%3?1.2:2}" fill="#F3EEE4" opacity=".7"/>`}return s};
+const S={
+ aurora:()=>stars(40)+`<path d="M-20 150 C80 60 160 170 260 90 S420 40 520 110" stroke="#7FE0B5" stroke-width="40" fill="none" opacity=".35" filter="url(#b)"/><path d="M-20 120 C90 50 180 140 280 70 S430 30 520 80" stroke="#9FF3C9" stroke-width="16" fill="none" opacity=".55" filter="url(#b)"/>`+peaks(300,[90,140,70,120,100],'#123F4C')+wave(320,6,1,'#8FA9B2')+`<g fill="#0B2C36">${[60,120,400,450].map(x=>`<path d="M${x} 330 l14 -46 l14 46z"/>`).join('')}</g>`,
+ city:()=>sun(380,150,60,'#FF9466',.9)+`<g fill="#0F3A47">${[[20,90,60],[90,70,160],[170,110,120],[240,60,200],[310,80,110],[400,100,150]].map(([x,w,h])=>`<rect x="${x}" y="${330-h}" width="${w}" height="${h}"/>`).join('')}<path d="M255 140 l25 -60 l25 60z"/><path d="M200 220 l15 -40 l15 40z"/></g>`+wave(330,4,2,'#0B2C36'),
+ island:()=>sun(110,110,46,'#FFF4E8')+`<path d="M60 300 C120 160 260 120 330 170 C390 210 440 260 470 300Z" fill="#2E7D6B"/><path d="M150 300 C200 210 290 190 360 230 C400 255 420 280 430 300Z" fill="#3A9A80"/>`+wave(300,5,0,'#2A6271')+wave(330,4,2,'#123F4C'),
+ village:()=>sun(400,110,50,'#FF9466')+wave(250,10,1,'#D9C7A6')+`<g>${[60,150,240,330].map((x,i)=>`<rect x="${x}" y="${250-(i%2)*10}" width="70" height="60" fill="#FFFFFF"/><path d="M${x-4} ${250-(i%2)*10} L${x+35} ${180-(i%2)*10} L${x+74} ${250-(i%2)*10}Z" fill="#8C9AA0"/><circle cx="${x+35}" cy="${176-(i%2)*10}" r="6" fill="#FFFFFF"/>`).join('')}</g>`+wave(320,4,3,'#7FB3A8'),
+ mountains:()=>sun(250,130,52,'#FFE2C6')+peaks(260,[150,210,170,230,160],'#2A6271')+peaks(300,[90,130,110,150],'#0F3A47')+wave(320,3,1,'#7FB3A8')+wave(350,3,2,'#0B2C36'),
+ road:()=>sun(250,150,70,'#FF9466')+peaks(250,[120,170,140,190,130],'#0F3A47')+wave(260,12,1,'#123F4C')+`<path d="M248 390 C250 340 200 320 230 290 C260 262 300 268 270 250" stroke="#F3EEE4" stroke-width="26" fill="none" stroke-linecap="round" opacity=".9"/><path d="M248 390 C250 340 200 320 230 290 C260 262 300 268 270 250" stroke="#FF9466" stroke-width="3" stroke-dasharray="10 10" fill="none"/>`,
+ fjord:()=>sun(380,90,40,'#FFF4E8')+`<path d="M0 90 L120 70 L180 300 L0 330Z" fill="#0F3A47"/><path d="M496 80 L360 110 L300 300 L496 330Z" fill="#123F4C"/>`+wave(300,3,1,'#2A6271')+`<g>${[40,70,100].map((x,i)=>`<rect x="${x}" y="${290-i*6}" width="22" height="18" fill="${['#FF9466','#F3EEE4','#E0703F'][i]}"/>`).join('')}</g>`+wave(335,3,2,'#123F4C'),
+ eclipse:()=>stars(30)+`<circle cx="250" cy="140" r="70" fill="#FFB27F" opacity=".25" filter="url(#b)"/><circle cx="250" cy="140" r="52" fill="#FFE2C6"/><circle cx="250" cy="140" r="48" fill="#071A21"/>`+`<g fill="#5A4636">${[70,130,190,250,310,370,430].map(x=>`<rect x="${x}" y="230" width="24" height="90"/><rect x="${x-6}" y="222" width="36" height="12"/>`).join('')}<rect x="50" y="210" width="420" height="14"/></g>`+wave(320,3,1,'#3B2A3A'),
+ coast:()=>sun(390,120,48,'#FF9466')+`<g fill="#F3EEE4">${[30,85,140,195].map((x,i)=>`<rect x="${x}" y="${200+i*8}" width="48" height="${110-i*8}"/><path d="M${x-3} ${200+i*8} L${x+24} ${180+i*8} L${x+51} ${200+i*8}Z" fill="#E0703F"/>`).join('')}<rect x="120" y="120" width="26" height="90"/><path d="M116 120 L133 92 L150 120Z" fill="#E0703F"/></g>`+wave(300,5,1,'#2A6271')+wave(330,4,2,'#123F4C'),
+ hills:()=>sun(120,130,56,'#FFE2C6')+wave(230,20,0,'#E0703F')+wave(270,16,2,'#C4573A')+`<g fill="#5A3A2E"><rect x="300" y="190" width="120" height="70"/><path d="M296 190 L360 140 L424 190Z"/><rect x="345" y="120" width="30" height="80"/><path d="M340 120 L360 86 L380 120Z"/></g>`+wave(320,10,3,'#8A3B2A'),
+ desert:()=>sun(360,120,56,'#FFF4E8')+peaks(240,[80,120,100],'#C98B5E')+wave(270,18,1,'#E0A06E')+wave(310,14,3,'#D18A55')+`<g fill="#5A3A2E"><rect x="90" y="210" width="60" height="60"/><circle cx="120" cy="210" r="30"/><rect x="160" y="190" width="12" height="80"/></g>`,
+ medina:()=>sun(250,170,80,'#FF9466')+`<g fill="#0F3A47">${[[0,120,120],[110,90,80],[190,110,150],[290,70,100],[350,146,130]].map(([x,w,h])=>`<rect x="${x}" y="${330-h}" width="${w}" height="${h}"/>`).join('')}<rect x="225" y="110" width="40" height="120"/><rect x="221" y="102" width="48" height="12"/><path d="M235 102 h20 v-18 h-20z"/></g>`+wave(330,3,1,'#0B2C36')
+};
+document.querySelectorAll('[data-scene]').forEach(el=>{const [a,b]=el.dataset.sky.split(',');const id='g'+Math.random().toString(36).slice(2);
+ el.insertAdjacentHTML('afterbegin',`<svg width="100%" height="100%" viewBox="0 0 ${W} ${H}" preserveAspectRatio="xMidYMid slice"><defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient><filter id="b"><feGaussianBlur stdDeviation="8"/></filter></defs><rect width="${W}" height="${H}" fill="url(#${id})"/>${S[el.dataset.scene]()}</svg>`)});
+</script>
+</body></html>
