@@ -1,0 +1,60 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+/* Reel quiz « Devinez où c'est » : calques transparents 1080 × 1920 posés sur de vraies vidéos (Pexels).
+   node ../../2026-12-21/reel-2027/labels.mjs <dossier>  → un PNG par .l[id] */
+@font-face{font-family:SG;font-weight:600;src:url(../../../templates/fonts/space-grotesk-latin-600-normal.woff2)}
+@font-face{font-family:In;font-weight:500;src:url(../../../templates/fonts/inter-latin-500-normal.woff2)}
+html,body{margin:0;background:transparent}
+.l{position:relative;width:1080px;height:1920px;overflow:hidden;font-family:In,sans-serif;color:#F3EEE4}
+.round{position:absolute;left:80px;top:290px;font-family:SG;font-weight:600;font-size:46px;letter-spacing:.02em;color:#F3EEE4}
+.round b{color:#FF9466;font-weight:600}
+.q{position:absolute;left:80px;top:360px;font-family:SG;font-weight:600;font-size:92px;line-height:1;letter-spacing:-.03em}
+.cards{position:absolute;left:80px;right:80px;top:560px;display:flex;flex-direction:column;gap:34px}
+.card{display:flex;align-items:center;gap:30px;background:#F3EEE4;color:#071A21;border-radius:36px;padding:34px 40px;box-shadow:0 20px 60px rgba(0,0,0,.35)}
+.card .n{flex:none;width:92px;height:92px;border-radius:50%;background:#FF9466;color:#071A21;font-family:SG;font-weight:600;font-size:52px;display:flex;align-items:center;justify-content:center}
+.card .t{font-family:SG;font-weight:600;font-size:50px;line-height:1.12;letter-spacing:-.01em}
+.card.hide{visibility:hidden}
+.shadeb{position:absolute;left:0;right:0;bottom:0;height:1000px;background:linear-gradient(0deg,rgba(7,26,33,.85),rgba(7,26,33,.55) 50%,rgba(7,26,33,0))}
+.rev{position:absolute;left:80px;right:80px;top:1130px}
+.rev .k{font-size:40px;color:#F3EEE4;opacity:.9}
+.rev .p{font-family:SG;font-weight:600;font-size:128px;line-height:1;letter-spacing:-.04em;margin-top:10px}
+.rev .c{font-family:SG;font-weight:600;font-size:60px;color:#FF9466;margin-top:16px}
+.ok{position:absolute;right:80px;top:290px;width:110px;height:110px;border-radius:50%;background:#FF9466;color:#071A21;font-family:SG;font-weight:600;font-size:64px;display:flex;align-items:center;justify-content:center}
+</style></head><body>
+
+<div class="l" id="hook" style="background:#071A21">
+  <div style="position:absolute;inset:0;background:radial-gradient(60% 34% at 50% 70%,rgba(255,148,102,.35),transparent 70%)"></div>
+  <div style="position:absolute;left:80px;right:80px;top:420px;font-family:SG;font-weight:600;font-size:150px;line-height:.98;letter-spacing:-.04em">Devinez<br>où c'est.</div>
+  <div style="position:absolute;left:84px;top:760px;font-family:SG;font-weight:600;font-size:66px;color:#FF9466;line-height:1.1">3 lieux, 3 indices.<br>Vous trouvez avant<br>la réponse&nbsp;?</div>
+  <div style="position:absolute;left:84px;top:1110px;font-size:40px;opacity:.85">Comptez vos points 👇</div>
+  <svg style="position:absolute;left:0;bottom:0" width="1080" height="420" viewBox="0 0 1080 420" preserveAspectRatio="none"><path d="M0 110 C220 80 430 86 620 104 C800 122 940 120 1080 104 L1080 420 L0 420Z" fill="#0F3A47"/><path d="M0 200 C260 180 520 186 720 200 C880 212 1000 208 1080 200 L1080 420 L0 420Z" fill="#0B2C36"/></svg>
+</div>
+
+<div class="l" id="end" style="background:#071A21">
+  <div style="position:absolute;inset:0;background:radial-gradient(60% 34% at 50% 62%,rgba(255,148,102,.38),transparent 70%)"></div>
+  <div style="position:absolute;left:340px;top:1140px;width:400px;height:400px;border-radius:50%;background:#FF9466"></div>
+  <svg style="position:absolute;left:0;bottom:0" width="1080" height="560" viewBox="0 0 1080 560" preserveAspectRatio="none"><path d="M0 150 C220 110 430 116 620 140 C800 164 940 160 1080 140 L1080 560 L0 560Z" fill="#0F3A47"/><path d="M0 270 C260 244 520 250 720 270 C880 286 1000 280 1080 272 L1080 560 L0 560Z" fill="#0B2C36"/></svg>
+  <img src="../../../templates/logo-mark-white.png" style="position:absolute;width:420px;left:310px;top:990px">
+  <div style="position:absolute;left:90px;right:90px;top:330px;text-align:center">
+    <div style="font-family:SG;font-weight:600;font-size:96px;line-height:1.04">Alors,<br><span style="color:#FF9466">combien sur 3&nbsp;?</span></div>
+    <div style="margin-top:34px;font-size:44px">Dites votre score en commentaire 👇</div>
+    <div style="margin-top:44px;font-size:40px;color:#B9C6C8">Votre prochain voyage, jour par jour,<br>sur <span style="color:#F3EEE4">flymanta.com</span></div>
+  </div>
+</div>
+
+<div id="gen"></div>
+<script>
+const R=[
+ ["1","Un lac au pied des montagnes","Une mine de sel préhistorique","On y parle allemand","Hallstatt","Autriche"],
+ ["2","Des ruelles peintes en bleu","Dans les montagnes du Rif","En Afrique du Nord","Chefchaouen","Maroc"],
+ ["3","Des « cheminées de fées »","Des églises creusées dans la roche","Des montgolfières au lever du jour","La Cappadoce","Turquie"],
+];
+let h="";
+R.forEach(([n,a,b,c,p,co])=>{
+  for(let k=1;k<=3;k++){
+    h+=`<div class="l" id="r${n}c${k}"><div class="round">Lieu <b>${n}</b>/3</div><div class="q">Où est-on&nbsp;?</div><div class="cards">`+
+      [a,b,c].map((t,i)=>`<div class="card${i<k?"":" hide"}"><div class="n">${i+1}</div><div class="t">${t}</div></div>`).join("")+`</div></div>`;
+  }
+  h+=`<div class="l" id="r${n}rev"><div class="shadeb"></div><div class="round">Lieu <b>${n}</b>/3</div><div class="ok">✓</div><div class="rev"><div class="k">C'était…</div><div class="p">${p}</div><div class="c">${co}</div></div></div>`;
+});
+document.getElementById("gen").innerHTML=h;
+</script></body></html>

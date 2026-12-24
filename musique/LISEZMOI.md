@@ -16,8 +16,8 @@ Pistes MP3 libres de droits intégrées dans les vidéos (c'est la musique que F
 | tunetank-feel-good-travel-indie-music-349093.mp3 | voyage, lumineux | Reel « Où partir en 2027 » (21 déc.) |
 | abydos_music-upbeat-stylish-indie-rock-1-minute-edit-206694.mp3 | rock, stylé | Reel spécial couple |
 | abydos_music-live-slowly-1-minute-edit-321524.mp3 | calme | |
-| alex_makemusic-feels-like-saturday-637034.mp3 | week-end, joyeux | |
+| alex_makemusic-feels-like-saturday-637034.mp3 | week-end, joyeux | Reel quiz « Devinez où c'est » (30 déc.) |
 | bodleasons-lofi-chill-smooth-chill-lofi-for-vlogs-and-background-music-159456.mp3 | lofi, chill | |
 | djovan-whispers-of-the-atlas-422843.mp3 | dépaysant, Maroc | |
-| music-for-videos-easy-listening-and-positive-cooking-travel-kitchen-187692.mp3 | positif, léger | |
+| music-for-videos-easy-listening-and-positive-cooking-travel-kitchen-187692.mp3 | positif, léger | Reel démo « Premier voyage de 2027 » (1er janv.) |
 | villatic_music-ocean-breeze-summer-feel-good-vibes-576105.mp3 | été, mer | |
